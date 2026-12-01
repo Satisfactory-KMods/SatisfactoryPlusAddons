@@ -10,4 +10,4 @@ description:
   ns: SatisfactoryPlus.Modules
   key: IndustrialFermentation.Description
   source: Ferment crops into Bioethanol and Spent Mash for fuel, chemicals, compost and feed.
-defaultEnabled: false
+defaultEnabled: true

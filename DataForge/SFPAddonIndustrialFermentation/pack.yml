@@ -2,7 +2,7 @@ ref: SFPAddonIndustrialFermentation
 name: Industrial Fermentation
 version: 0.1.0
 description: Fermentation recipes and research for Satisfactory Plus.
-enabled: false
+enabled: true
 dependencies:
 - SatisfactoryPlusDataForge
 conditions:
