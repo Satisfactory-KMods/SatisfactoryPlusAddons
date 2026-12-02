@@ -36,8 +36,7 @@ Satisfactory Plus Addons supplies optional content modules for Satisfactory Plus
 
 ## 🧩 Modules
 
-- Module packs extend Satisfactory Plus through KDataForge.
-- No module packs are included yet.
+- Industrial Fermentation adds the Fermenter, recipes for turning crops into Bioethanol and Spent Mash, and new Farming research. It is enabled by default and can be turned off in Content Modifiers when starting a new game.
 
 {{GALLERY}}
 
