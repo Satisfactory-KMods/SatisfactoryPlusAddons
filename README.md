@@ -36,6 +36,8 @@ Satisfactory Plus Addons supplies optional content modules for Satisfactory Plus
 
 ## 🧩 Modules
 
+- Delivery Fluids adds fluids to repeatable contracts from Tier 6 and selected contracts in Tiers 9 and 10. At the HUB, Leading-edge Production requires 250 m³ of Sulfuric Acid and Stellar Genesis requires 500 m³ of Nitric Acid. Unlock the corresponding acid recipe, FaxIT Core, Data Storage Disk, Solid Transfer, Fluid Transport and the HUB Adapter. Connect the adapter to your FaxIT network and supply the acid through a Fluid Scanner. The module is enabled by default. Disabling it removes these extra requirements.
+  Existing saves keep their earlier payments. An unfinished milestone, including one already selected at the HUB, may also require the new fluid. Completed milestones and Space Elevator phases stay unchanged.
 - Industrial Fermentation adds the Fermenter, recipes for turning crops into Bioethanol and Spent Mash, and new Farming research. It is disabled by default. Enable it in Content Modifiers when starting a new game.
 
 {{GALLERY}}
