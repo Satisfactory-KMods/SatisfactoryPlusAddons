@@ -1,0 +1,14 @@
+ref: SFPAddonWeaving
+name: Weaving
+version: 0.1.0
+description: Optional Weaving Machine module for Satisfactory Plus.
+contributer: Kyri123
+enabled: true
+dependencies:
+  - SatisfactoryPlusDataForge
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - KLib
+    - FicsitFarming
+    - RefinedPower

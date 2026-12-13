@@ -1,0 +1,13 @@
+type: sfpmodule
+category: Production
+id: Weaving
+icon: /Game/FactoryGame/Resource/Parts/GenericBiomass/UI/IconDesc_Fabric_256.IconDesc_Fabric_256
+name:
+  ns: SatisfactoryPlus.Modules
+  key: Weaving.Name
+  source: Weaving
+description:
+  ns: SatisfactoryPlus.Modules
+  key: Weaving.Description
+  source: Adds the Weaving Machine. It weaves Cotton into Fabric and Leaves and takes over Carbon Mesh from the Assembler. A KMods Coupon delivery in Tier 5 unlocks Mycelia Fabric. Turned off, Carbon Mesh stays in the Assembler.
+defaultEnabled: false

@@ -1,0 +1,23 @@
+type: recipe
+recipes:
+  - id: Recipe_Weaving_CarbonMesh
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SFPAddonWeaving
+        key: Recipe.CarbonMesh.Name
+        source: Carbon Mesh
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Powder/Desc_CarbonDust.Desc_CarbonDust_C
+          Amount: 4
+        - ItemClass: /Game/FactoryGame/Resource/Parts/HeavyOilResidue/Desc_HeavyOilResidue.Desc_HeavyOilResidue_C
+          Amount: 500
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/CarbonMesh/Desc_CarbonMesh.Desc_CarbonMesh_C
+          Amount: 2
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /KLib/Assets/Buildings/WeavingMachine/Build_WeavingMachine.Build_WeavingMachine_C
+remove:
+  # The Weaving Machine takes over Carbon Mesh while the module is on.
+  - /SatisfactoryPlus/Content/Recipes/Assembler/Recipe_Assembler_CarbonMesh.Recipe_Assembler_CarbonMesh_C

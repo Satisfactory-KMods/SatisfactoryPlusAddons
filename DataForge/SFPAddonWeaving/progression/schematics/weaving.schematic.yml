@@ -1,0 +1,25 @@
+type: schematic
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Farming/Schematic_Tree_Farming_Fabric.Schematic_Tree_Farming_Fabric_C
+    register: false
+    recipes:
+      - /KLib/Assets/Buildings/WeavingMachine/Recipe_WeavingMachine.Recipe_WeavingMachine_C
+      - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_WovenFabric
+  - class: /RefinedPower/Schematics/Schematic_RP_7_2.Schematic_RP_7_2_C
+    register: false
+    recipes:
+      - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_CarbonMesh
+  - id: Schematic_Weaving_MyceliaFabric
+    properties:
+      mType: EST_Custom
+      mDisplayName:
+        ns: SFPAddonWeaving
+        key: Schematic.MyceliaFabric.Name
+        source: 'Alternate: Mycelia Fabric'
+      mTechTier: 5
+      mHiddenUntilDependenciesMet: true
+      mSchematicIcon:
+        ResourceObject: /Game/FactoryGame/Resource/Parts/GenericBiomass/UI/IconDesc_Fabric_256.IconDesc_Fabric_256
+      mSmallSchematicIcon: /Game/FactoryGame/Resource/Parts/GenericBiomass/UI/IconDesc_Fabric_64.IconDesc_Fabric_64
+    recipes:
+      - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_MyceliaFabric

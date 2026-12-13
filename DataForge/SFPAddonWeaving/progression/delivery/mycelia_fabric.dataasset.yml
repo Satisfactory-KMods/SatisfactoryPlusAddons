@@ -1,0 +1,45 @@
+type: dataasset
+assets:
+  - id: Delivery_MyceliaFabric
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTier05.BP_DeliveryTier05_C
+      # Below DT_T05_050 (Fabric Artifact Contract) at (6,1).
+      mCoordinate:
+        X: 6
+        Y: 2
+      mParentTask: EKAPIDeliveryTaskParent::Above
+      bRequireAllParents: true
+      mRequiredParentCompletions: 1
+      bIsEndless: false
+      mName:
+        ns: SatisfactoryPlus.Delivery
+        key: Weaving.MyceliaFabric.Name
+        source: Mycelia Fabric Unlock
+      mDescription:
+        ns: SatisfactoryPlus.Delivery
+        key: Weaving.MyceliaFabric.Description
+        source: 'Unlocks the Weaving Machine recipe Alternate: Mycelia Fabric. Mycelia and water, woven into fabric.'
+      mIcon: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      mCosts:
+        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+          Amount: 1
+        - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C
+          Amount: 300
+        - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C
+          Amount: 150
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Farming/Schematic_Tree_Farming_Fabric.Schematic_Tree_Farming_Fabric_C
+            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Evo/Schematic_Trees_Evo_Mush_3_0.Schematic_Trees_Evo_Mush_3_0_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
+        properties:
+          mRequiredCompletion: 1
+          mSchematics:
+            - Schematic_Weaving_MyceliaFabric

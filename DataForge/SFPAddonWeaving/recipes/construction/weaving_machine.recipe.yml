@@ -1,0 +1,4 @@
+type: recipe
+recipes:
+  - class: /KLib/Assets/Buildings/WeavingMachine/Recipe_WeavingMachine.Recipe_WeavingMachine_C
+    register: true
