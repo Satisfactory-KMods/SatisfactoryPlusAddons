@@ -1,0 +1,9 @@
+type: cdo
+patches:
+  - target: /RefinedPower/Buildables/Factory/SolarPanelMk2_New/Recipe_SolarPanel_Mk2_New.Recipe_SolarPanel_Mk2_New_C
+    properties:
+      mIngredients:
+        $op: append
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/CarbonMesh/Desc_CarbonMesh.Desc_CarbonMesh_C
+            Amount: 10

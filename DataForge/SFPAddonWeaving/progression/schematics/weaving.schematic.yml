@@ -9,6 +9,7 @@ schematics:
     register: false
     recipes:
       - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_CarbonMesh
+      - /SatisfactoryPlus/Content/Recipes/Assembler/Recipe_Assembler_CarbonMesh.Recipe_Assembler_CarbonMesh_C
   - id: Schematic_Weaving_MyceliaFabric
     properties:
       mType: EST_Custom
