@@ -1,0 +1,51 @@
+type: dataasset
+# Count sets the world quota. Chance weights each available source placement.
+assets:
+  - id: LimeSlugMutation
+    class: /Script/KAPI.KAPIWorldSlugMutationData
+    properties:
+      SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_Lime.PDA_Slug_Lime
+      Count: 12
+      PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_Lime.SlugDesc_Lime_C
+      ReplacementSources:
+        - Blue
+        - Yellow
+        - Purple
+      Chance: 0.01
+      SourceChanceOverrides:
+        - Source: Yellow
+          Chance: 0.02
+        - Source: Purple
+          Chance: 0.04
+  - id: TurquoiseSlugMutation
+    class: /Script/KAPI.KAPIWorldSlugMutationData
+    properties:
+      SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_Turquise.PDA_Slug_Turquise
+      Count: 6
+      PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_Turquise.SlugDesc_Turquise_C
+      ReplacementSources:
+        - Blue
+        - Yellow
+        - Purple
+      Chance: 0.01
+      SourceChanceOverrides:
+        - Source: Yellow
+          Chance: 0.02
+        - Source: Purple
+          Chance: 0.08
+  - id: RedSlugMutation
+    class: /Script/KAPI.KAPIWorldSlugMutationData
+    properties:
+      SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_Red.PDA_Slug_Red
+      Count: 3
+      PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_Red.SlugDesc_Red_C
+      ReplacementSources:
+        - Blue
+        - Yellow
+        - Purple
+      Chance: 0.01
+      SourceChanceOverrides:
+        - Source: Yellow
+          Chance: 0.02
+        - Source: Purple
+          Chance: 0.16

@@ -9,9 +9,9 @@ recipes:
         source: 'Alternate: Mycelia Fabric'
       mIngredients:
         - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C
-          Amount: 10
+          Amount: 4
         - ItemClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
-          Amount: 500
+          Amount: 2000
       mProduct:
         - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C
           Amount: 2

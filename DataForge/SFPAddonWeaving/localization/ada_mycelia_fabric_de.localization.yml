@@ -1,0 +1,19 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_Delivery_MyceliaFabric.Title:
+    source: Mycelia Fabric
+    text: Stoff aus Myzel
+  MSG_SFP_Delivery_MyceliaFabric.Body:
+    source: The Mycelia Fabric recipe is now available. Supply the Weaving Machine with Mycelia and Water. This recipe produces Fabric without the Leaves.
+    text: Das Rezept für Stoff aus Myzel ist jetzt verfügbar. Versorge die Webmaschine mit Myzel und Wasser. Mit diesem Rezept stellst du Stoff her, ohne dass Blätter anfallen.
+  MSG_SFP_Delivery_MyceliaFabric.Subtitle_001:
+    source: The Mycelia Fabric recipe is now available.
+    text: Das Rezept für Stoff aus Myzel ist jetzt verfügbar.
+  MSG_SFP_Delivery_MyceliaFabric.Subtitle_002:
+    source: Supply the Weaving Machine with Mycelia and Water.
+    text: Versorge die Webmaschine mit Myzel und Wasser.
+  MSG_SFP_Delivery_MyceliaFabric.Subtitle_003:
+    source: This recipe produces Fabric without the Leaves.
+    text: Mit diesem Rezept stellst du Stoff her, ohne dass Blätter anfallen.

@@ -9,7 +9,9 @@ recipes:
         source: Woven Fabric
       mIngredients:
         - ItemClass: /FicsitFarming/Resources/Crops/Cotton/Desc_FF_Crop_Cotton.Desc_FF_Crop_Cotton_C
-          Amount: 12
+          Amount: 9
+        - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C
+          Amount: 1
       mProduct:
         - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C
           Amount: 3

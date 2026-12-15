@@ -1,0 +1,56 @@
+type: sound
+sounds:
+  - id: Audio_ADA_MSG_SFP_FirstBuild_DeliveryFluids
+    file: audio/ada/custom/msg_sfp_first_build_delivery_fluids.ogg
+    name: HUB Adapter
+    description: 'Volume of ADA message: HUB Adapter'
+    category: Satisfactory
+    subCategory: ADA
+---
+type: dataasset
+assets:
+  - id: Message_ADA_MSG_SFP_FirstBuild_DeliveryFluids
+    class: /Script/FactoryGame.FGMessage
+    properties:
+      mTitle:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_DeliveryFluids.Title
+        source: HUB Adapter
+      mMessage:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_DeliveryFluids.Body
+        source: HUB Adapter installed. For milestones that require fluids, connect the adapter to your
+          FaxIT network. Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary.
+      mAudioEvent: Audio_ADA_MSG_SFP_FirstBuild_DeliveryFluids
+      mSubtitles:
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_001
+            source: HUB Adapter installed. For milestones that require fluids, connect the adapter to
+              your FaxIT network.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 0.0
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_002
+            source: Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 6.869433107
+      mMessageSharing: EMS_AlwaysShare
+      mMessageSharingDistanceOverride: 0.0
+      mTrigger:
+        class: /Game/FactoryGame/AvailabilityDependencies/BP_ActorsBuiltDependency.BP_ActorsBuiltDependency_C
+        properties:
+          mActorsBuiltCount:
+            /KLib/Assets/Buildings/Faxit/Build_CS_DeliveryAdapter_Hub.Build_CS_DeliveryAdapter_Hub_C: 1
+          mType: ABT_BuiltTotal
+          mIsPlayerSpecific: false
+      mTriggerDelay: 0.0
+      mConditions: []
+      mCanBeQueued: true
+      mCanBeRepeated: false
+      mCanInterrupt: false
+      mPlayInterruptMessage: false
+      mBlockedByCooldown: false
+      mPriority: 1.0
+      mUnlocks: []

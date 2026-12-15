@@ -1,0 +1,7 @@
+type: sinkpoints
+track: Default
+entries:
+  - item: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C
+    points: 230
+  - item: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltMagnetYoke.Desc_CobaltMagnetYoke_C
+    points: 550

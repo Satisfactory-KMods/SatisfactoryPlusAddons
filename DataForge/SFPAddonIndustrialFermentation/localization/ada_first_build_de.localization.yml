@@ -1,0 +1,16 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_FirstBuild_IndustrialFermentation.Title:
+    source: Fermenter
+    text: Fermenter
+  MSG_SFP_FirstBuild_IndustrialFermentation.Body:
+    source: Your Fermenter is ready. Turning corn into Bioethanol also produces Spent Mash. Keep the solid output clear. The microorganisms have agreed to work for food. They have not agreed to clean up.
+    text: Dein Fermenter ist bereit. Bei der Herstellung von Bioethanol aus Mais entsteht auch Schlempe. Halte den Feststoffausgang frei. Die Mikroorganismen arbeiten für Nahrung. Aufräumen war nicht Teil der Vereinbarung.
+  MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_001:
+    source: Your Fermenter is ready. Turning corn into Bioethanol also produces Spent Mash.
+    text: Dein Fermenter ist bereit. Bei der Herstellung von Bioethanol aus Mais entsteht auch Schlempe.
+  MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_002:
+    source: Keep the solid output clear. The microorganisms have agreed to work for food. They have not agreed to clean up.
+    text: Halte den Feststoffausgang frei. Die Mikroorganismen arbeiten für Nahrung. Aufräumen war nicht Teil der Vereinbarung.

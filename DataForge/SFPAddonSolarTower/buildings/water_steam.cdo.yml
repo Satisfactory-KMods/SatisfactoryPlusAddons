@@ -1,0 +1,12 @@
+# Reuse the single water entry. 1 m³ every 0.5 seconds gives 120 m³/min.
+type: cdo
+patches:
+  - target: /RefinedPower/Buildables/SolarPowerTower/Tower/Asset_RP_SolarPowerTower_WaterSteam.Asset_RP_SolarPowerTower_WaterSteam
+    properties:
+      mInput:
+        ItemClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
+        Amount: 1000
+      mOutput:
+        ItemClass: /KLib/Assets/Ressources/Raw/Gas/Desc_Gas_Steam_Hot.Desc_Gas_Steam_Hot_C
+        Amount: 1000
+      mMinHeatValue: 200.0

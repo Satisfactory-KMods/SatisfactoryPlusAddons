@@ -1,0 +1,28 @@
+type: localization
+namespace: SFPAddonCobaltWorkshop
+culture: de
+entries:
+  Recipe.CobaltAngleContacts.Name:
+    source: Cobalt Angle Contacts
+    text: Kobalt-Winkelkontakte
+  Recipe.ContactConnector.Name:
+    source: Contact Connector
+    text: Highspeed-Anschluss mit Winkelkontakten
+  Recipe.CobaltMagnetYoke.Name:
+    source: Cobalt Magnet Yoke
+    text: Kobalt-Magnetjoch
+  Recipe.YokeMotor.Name:
+    source: Yoke Motor
+    text: Motor mit Magnetjoch
+  Schematic.ContactStamping.Name:
+    source: Contact Stamping
+    text: Kontakte stanzen
+  Schematic.ContactStamping.Description:
+    source: Supply the workshop with cobalt plates, tinned wire and circuit boards. Unlocks Cobalt Angle Contacts and the Contact Connector recipe.
+    text: Liefere Kobaltplatten, verzinnten Draht und Platinen an die Werkstatt. Damit schaltest du Kobalt-Winkelkontakte und das Rezept „Highspeed-Anschluss mit Winkelkontakten“ frei.
+  Schematic.MagneticDrive.Name:
+    source: Magnetic Drive Assembly
+    text: Magnetantrieb montieren
+  Schematic.MagneticDrive.Description:
+    source: Deliver high-speed connectors and magnetic cores. Unlocks Cobalt Magnet Yokes and the Yoke Motor recipe.
+    text: Liefere Highspeed-Anschlüsse und Magnetkerne. Damit schaltest du Kobalt-Magnetjoche und das Rezept „Motor mit Magnetjoch“ frei.

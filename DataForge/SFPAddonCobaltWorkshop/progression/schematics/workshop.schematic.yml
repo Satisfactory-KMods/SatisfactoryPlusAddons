@@ -1,0 +1,40 @@
+type: schematic
+schematics:
+  - id: Schematic_ContactStamping
+    properties:
+      mType: EST_Custom
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Schematic.ContactStamping.Name
+        source: Contact Stamping
+      mDescription:
+        ns: SFPAddonCobaltWorkshop
+        key: Schematic.ContactStamping.Description
+        source: Supply the workshop with cobalt plates, tinned wire and circuit boards. Unlocks Cobalt Angle Contacts and the Contact Connector recipe.
+      mTechTier: 6
+      mHiddenUntilDependenciesMet: true
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Parts/Production/Metal/CobaltComponents/UI/IconDesc_CobaltAngleContacts_256.IconDesc_CobaltAngleContacts_256
+      mSmallSchematicIcon: /KLib/Assets/Parts/Production/Metal/CobaltComponents/UI/IconDesc_CobaltAngleContacts_256.IconDesc_CobaltAngleContacts_256
+    recipes:
+      - /KDataForge/Gen/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Recipe_CobaltWorkshop_1
+      - /KDataForge/Gen/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Recipe_CobaltWorkshop_2
+  - id: Schematic_MagneticDrive
+    properties:
+      mType: EST_Custom
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Schematic.MagneticDrive.Name
+        source: Magnetic Drive Assembly
+      mDescription:
+        ns: SFPAddonCobaltWorkshop
+        key: Schematic.MagneticDrive.Description
+        source: Deliver high-speed connectors and magnetic cores. Unlocks Cobalt Magnet Yokes and the Yoke Motor recipe.
+      mTechTier: 6
+      mHiddenUntilDependenciesMet: true
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Parts/Production/Metal/CobaltComponents/UI/IconDesc_CobaltMagnetYoke_256.IconDesc_CobaltMagnetYoke_256
+      mSmallSchematicIcon: /KLib/Assets/Parts/Production/Metal/CobaltComponents/UI/IconDesc_CobaltMagnetYoke_256.IconDesc_CobaltMagnetYoke_256
+    recipes:
+      - /KDataForge/Gen/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Recipe_CobaltWorkshop_3
+      - /KDataForge/Gen/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Recipe_CobaltWorkshop_4

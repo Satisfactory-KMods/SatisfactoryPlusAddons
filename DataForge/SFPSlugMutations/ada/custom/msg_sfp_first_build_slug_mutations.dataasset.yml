@@ -1,0 +1,58 @@
+type: sound
+sounds:
+  - id: Audio_ADA_MSG_SFP_FirstBuild_SlugMutations
+    file: audio/ada/custom/msg_sfp_first_build_slug_mutations.ogg
+    name: Power Slug Variants
+    description: 'Volume of ADA message: Power Slug Variants'
+    category: Satisfactory
+    subCategory: ADA
+---
+type: dataasset
+assets:
+  - id: Message_ADA_MSG_SFP_FirstBuild_SlugMutations
+    class: /Script/FactoryGame.FGMessage
+    properties:
+      mTitle:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_SlugMutations.Title
+        source: Power Slug Variants
+      mMessage:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_SlugMutations.Body
+        source: Fluid Tank Module installed. Check the egg's fluid requirements before filling the tank.
+          While collecting specimens, look for white, lime, turquoise and red Power Slugs. They also occur
+          in the wild.
+      mAudioEvent: Audio_ADA_MSG_SFP_FirstBuild_SlugMutations
+      mSubtitles:
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_SlugMutations.Subtitle_001
+            source: Fluid Tank Module installed. Check the egg's fluid requirements before filling the
+              tank.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 0.0
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_SlugMutations.Subtitle_002
+            source: While collecting specimens, look for white, lime, turquoise and red Power Slugs. They
+              also occur in the wild.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 5.501836735
+      mMessageSharing: EMS_AlwaysShare
+      mMessageSharingDistanceOverride: 0.0
+      mTrigger:
+        class: /Game/FactoryGame/AvailabilityDependencies/BP_ActorsBuiltDependency.BP_ActorsBuiltDependency_C
+        properties:
+          mActorsBuiltCount:
+            /KLib/Assets/Buildings/SlugHatching/Modular/Hatchery/Build_Hatchery_Tank_Module.Build_Hatchery_Tank_Module_C: 1
+          mType: ABT_BuiltTotal
+          mIsPlayerSpecific: false
+      mTriggerDelay: 0.0
+      mConditions: []
+      mCanBeQueued: true
+      mCanBeRepeated: false
+      mCanInterrupt: false
+      mPlayInterruptMessage: false
+      mBlockedByCooldown: false
+      mPriority: 1.0
+      mUnlocks: []

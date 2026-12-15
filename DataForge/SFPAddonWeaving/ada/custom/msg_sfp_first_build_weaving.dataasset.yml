@@ -1,0 +1,56 @@
+type: sound
+sounds:
+  - id: Audio_ADA_MSG_SFP_FirstBuild_Weaving
+    file: audio/ada/custom/msg_sfp_first_build_weaving.ogg
+    name: Weaving Machine
+    description: 'Volume of ADA message: Weaving Machine'
+    category: Satisfactory
+    subCategory: ADA
+---
+type: dataasset
+assets:
+  - id: Message_ADA_MSG_SFP_FirstBuild_Weaving
+    class: /Script/FactoryGame.FGMessage
+    properties:
+      mTitle:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_Weaving.Title
+        source: Weaving Machine
+      mMessage:
+        ns: SFP_ADA
+        key: MSG_SFP_FirstBuild_Weaving.Body
+        source: Weaving Machine installed. Weaving cotton into Fabric also produces Leaves. Allow the
+          Leaves to back up, and the machine will stop producing Fabric. The trees have had their revenge.
+      mAudioEvent: Audio_ADA_MSG_SFP_FirstBuild_Weaving
+      mSubtitles:
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_Weaving.Subtitle_001
+            source: Weaving Machine installed. Weaving cotton into Fabric also produces Leaves.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 0.0
+        - Subtitle:
+            ns: SFP_ADA
+            key: MSG_SFP_FirstBuild_Weaving.Subtitle_002
+            source: Allow the Leaves to back up, and the machine will stop producing Fabric. The trees
+              have had their revenge.
+          SenderClass: /Game/FactoryGame/Interface/UI/Message/Sender/Sender_ADA.Sender_ADA_C
+          TimeStamp: 5.162517007
+      mMessageSharing: EMS_AlwaysShare
+      mMessageSharingDistanceOverride: 0.0
+      mTrigger:
+        class: /Game/FactoryGame/AvailabilityDependencies/BP_ActorsBuiltDependency.BP_ActorsBuiltDependency_C
+        properties:
+          mActorsBuiltCount:
+            /KLib/Assets/Buildings/WeavingMachine/Build_WeavingMachine.Build_WeavingMachine_C: 1
+          mType: ABT_BuiltTotal
+          mIsPlayerSpecific: false
+      mTriggerDelay: 0.0
+      mConditions: []
+      mCanBeQueued: true
+      mCanBeRepeated: false
+      mCanInterrupt: false
+      mPlayInterruptMessage: false
+      mBlockedByCooldown: false
+      mPriority: 1.0
+      mUnlocks: []

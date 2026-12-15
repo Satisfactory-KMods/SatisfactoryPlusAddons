@@ -4,10 +4,26 @@ research:
   register: false
   autoPath: true
   addNodes:
-  - schematic: Schematic_FermentationAlternates
+  - schematic: Schematic_FermentationFuels
     coordinate:
       X: 6
+      Y: 2
+    parents:
+    - schematic: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+    unhiddenBy:
+    - schematic: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+  - schematic: Schematic_FermentationCultures
+    coordinate:
+      X: 7
       Y: 3
+    parents:
+    - schematic: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+    unhiddenBy:
+    - schematic: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+  - schematic: Schematic_FermentationIndustry
+    coordinate:
+      X: 6
+      Y: 4
     parents:
     - schematic: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
     unhiddenBy:

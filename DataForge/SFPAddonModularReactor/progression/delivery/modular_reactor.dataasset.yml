@@ -1,0 +1,56 @@
+# Parent: DT_T08_036 at (1, -5).
+type: dataasset
+assets:
+  - id: Delivery_ModularReactor
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTier08.BP_DeliveryTier08_C
+      mCoordinate:
+        X: 2
+        Y: -5
+      mParentTask: EKAPIDeliveryTaskParent::Left
+      bRequireAllParents: true
+      mRequiredParentCompletions: 1
+      bIsEndless: false
+      mName:
+        ns: SatisfactoryPlus.Modules
+        key: ModularReactor.Name
+        source: Modular Reactor
+      mDescription:
+        ns: SatisfactoryPlus.Modules
+        key: ModularReactor.Description
+        source: Unlock a Modular Reactor through a Tier 8 Delivery. Build a ring with ten chambers, connect water
+          and coolant, and arrange uranium waste storage before loading fuel rods.
+      mIcon: /RefinedPower/Buildables/Factory/ModularReactor/Foundation/UI/Icon_RP_MR_Foundation.Icon_RP_MR_Foundation
+      mCosts:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Frames/TitaniumModularFrame/Desc_TitanModularFrame.Desc_TitanModularFrame_C
+          Amount: 5
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CoolingSystem/Desc_CoolingSystem.Desc_CoolingSystem_C
+          Amount: 30
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ComputerSuper/Desc_ComputerSuper.Desc_ComputerSuper_C
+          Amount: 10
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_1.Schematic_SF+_T7_1_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_3.Schematic_SF+_T7_3_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_0.Schematic_SF+_T8_0_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_1.Schematic_SF+_T8_1_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_2.Schematic_SF+_T8_2_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_3.Schematic_SF+_T8_3_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliveryUnlockReward.BP_DeliveryUnlockReward_C
+        properties:
+          mRequiredCompletion: 1
+        unlocks:
+          - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+            properties:
+              mRecipes:
+                - /RefinedPower/Buildables/Factory/ModularReactor/Foundation/Recipe_RP_MR_Foundation.Recipe_RP_MR_Foundation_C
+                - /RefinedPower/Buildables/Factory/ModularReactor/SupportRing/Recipe_RP_MR_SupportRing.Recipe_RP_MR_SupportRing_C
+                - /RefinedPower/Buildables/Factory/ModularReactor/IORing/Recipe_RP_MR_IORing_External.Recipe_RP_MR_IORing_External_C
+                - /RefinedPower/Buildables/Factory/ModularReactor/ReactorChamber/Recipe_RP_MR_ReactorChamber.Recipe_RP_MR_ReactorChamber_C
+                - /RefinedPower/Buildables/Factory/ModularReactor/Cooling/Recipe_RP_MR_ReactorCooling.Recipe_RP_MR_ReactorCooling_C
+                - /RefinedPower/Buildables/Factory/ModularReactor/Sheilding/Mk1/Recipe_RP_MR_ReactorSheildingMk1.Recipe_RP_MR_ReactorSheildingMk1_C

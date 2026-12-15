@@ -1,0 +1,13 @@
+type: sfpmodule
+category: Production
+id: CobaltWorkshop
+icon: /KLib/Assets/Parts/Production/Metal/CobaltComponents/UI/IconDesc_CobaltAngleContacts_256.IconDesc_CobaltAngleContacts_256
+name:
+  ns: SatisfactoryPlus.Modules
+  key: CobaltWorkshop.Name
+  source: Cobalt Workshop
+description:
+  ns: SatisfactoryPlus.Modules
+  key: CobaltWorkshop.Description
+  source: Stamp cobalt contacts for high-speed connectors and motors. Split production between both assembly lines as demand changes.
+defaultEnabled: false

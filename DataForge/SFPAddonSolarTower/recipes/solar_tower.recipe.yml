@@ -1,0 +1,6 @@
+type: recipe
+recipes:
+  - class: /RefinedPower/Buildables/SolarPowerTower/Tower/Recipe_RP_SolarPowerTower.Recipe_RP_SolarPowerTower_C
+    register: true
+  - class: /RefinedPower/Buildables/SolarPowerTower/Mirror/Recipe_RP_SolarPowerMirror.Recipe_RP_SolarPowerMirror_C
+    register: true

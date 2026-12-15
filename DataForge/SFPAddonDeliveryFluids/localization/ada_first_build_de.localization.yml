@@ -1,0 +1,16 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_FirstBuild_DeliveryFluids.Title:
+    source: HUB Adapter
+    text: HUB-Adapter
+  MSG_SFP_FirstBuild_DeliveryFluids.Body:
+    source: HUB Adapter installed. For milestones that require fluids, connect the adapter to your FaxIT network. Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary.
+    text: HUB-Adapter installiert. Verbinde ihn für Meilensteine, die Flüssigkeiten erfordern, mit deinem FaxIT-Netzwerk. Führe die angeforderte Flüssigkeit über einen Flüssigkeitsscanner zu. Du brauchst keinen Eimer.
+  MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_001:
+    source: HUB Adapter installed. For milestones that require fluids, connect the adapter to your FaxIT network.
+    text: HUB-Adapter installiert. Verbinde ihn für Meilensteine, die Flüssigkeiten erfordern, mit deinem FaxIT-Netzwerk.
+  MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_002:
+    source: Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary.
+    text: Führe die angeforderte Flüssigkeit über einen Flüssigkeitsscanner zu. Du brauchst keinen Eimer.

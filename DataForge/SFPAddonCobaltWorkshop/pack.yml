@@ -1,0 +1,13 @@
+ref: SFPAddonCobaltWorkshop
+name: Cobalt Workshop
+version: 0.1.0
+description: Stamp cobalt contacts for high-speed connectors and motors. Split production between both assembly lines as demand changes.
+contributer: Kyri123
+enabled: true
+dependencies:
+  - SatisfactoryPlusDataForge
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - KLib
+    - KModelLib

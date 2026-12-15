@@ -1,0 +1,15 @@
+type: sfpmodule
+category: Power
+id: SolarTower
+icon: /RefinedPower/Buildables/SolarPowerTower/Tower/Icon_RP_SolarPowerTower.Icon_RP_SolarPowerTower
+name:
+  ns: SatisfactoryPlus.Modules
+  key: SolarTower.Name
+  source: Solar Tower
+description:
+  ns: SatisfactoryPlus.Modules
+  key: SolarTower.Description
+  source: Unlock a Solar Tower and mirrors through a Tier 6 Delivery. Aim mirrors at the tower to turn water into
+    hot steam during daylight. Plan for backup power at night.
+defaultEnabled: false
+experimental: true

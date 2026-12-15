@@ -1,0 +1,16 @@
+type: localization
+namespace: ST_Klib
+culture: de
+entries:
+  Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C.mDisplayName:
+    source: Cobalt Angle Contacts
+    text: Kobalt-Winkelkontakte
+  Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C.mDescription:
+    source: Bent cobalt contacts with tinned terminals. Used in high-speed connectors and motors.
+    text: Gebogene Kobaltkontakte mit verzinnten Anschlüssen. Sie kommen in Highspeed-Anschlüssen und Motoren zum Einsatz.
+  Desc_CobaltMagnetYoke.Desc_CobaltMagnetYoke_C.mDisplayName:
+    source: Cobalt Magnet Yoke
+    text: Kobalt-Magnetjoch
+  Desc_CobaltMagnetYoke.Desc_CobaltMagnetYoke_C.mDescription:
+    source: A cobalt frame that guides magnetic flux through a motor assembly.
+    text: Ein Rahmen aus Kobalt, der den magnetischen Fluss durch den Motor leitet.

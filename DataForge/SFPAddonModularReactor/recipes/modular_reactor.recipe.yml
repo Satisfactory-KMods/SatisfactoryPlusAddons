@@ -1,0 +1,14 @@
+type: recipe
+recipes:
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/Foundation/Recipe_RP_MR_Foundation.Recipe_RP_MR_Foundation_C
+    register: true
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/SupportRing/Recipe_RP_MR_SupportRing.Recipe_RP_MR_SupportRing_C
+    register: true
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/IORing/Recipe_RP_MR_IORing_External.Recipe_RP_MR_IORing_External_C
+    register: true
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/ReactorChamber/Recipe_RP_MR_ReactorChamber.Recipe_RP_MR_ReactorChamber_C
+    register: true
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/Cooling/Recipe_RP_MR_ReactorCooling.Recipe_RP_MR_ReactorCooling_C
+    register: true
+  - class: /RefinedPower/Buildables/Factory/ModularReactor/Sheilding/Mk1/Recipe_RP_MR_ReactorSheildingMk1.Recipe_RP_MR_ReactorSheildingMk1_C
+    register: true

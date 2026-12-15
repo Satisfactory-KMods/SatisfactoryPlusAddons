@@ -1,0 +1,42 @@
+type: recipe
+recipes:
+  - id: Recipe_CobaltWorkshop_3
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Recipe.CobaltMagnetYoke.Name
+        source: Cobalt Magnet Yoke
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_CobaltPlates.Desc_CobaltPlates_C
+          Amount: 2
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Pipes/Desc_InvarPipe.Desc_InvarPipe_C
+          Amount: 1
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltMagnetYoke.Desc_CobaltMagnetYoke_C
+          Amount: 2
+      mManufactoringDuration: 12.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C
+  - id: Recipe_CobaltWorkshop_4
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Recipe.YokeMotor.Name
+        source: Yoke Motor
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltMagnetYoke.Desc_CobaltMagnetYoke_C
+          Amount: 5
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C
+          Amount: 5
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Rotor/Desc_Rotor.Desc_Rotor_C
+          Amount: 5
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Stator/Desc_Stator.Desc_Stator_C
+          Amount: 6
+      mProduct:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Motor/Desc_Motor.Desc_Motor_C
+          Amount: 5
+      mManufactoringDuration: 30.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C

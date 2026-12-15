@@ -1,0 +1,13 @@
+type: sfpmodule
+category: World
+id: SlugMutations
+icon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_WhiteSlug.Icon_WhiteSlug
+name:
+  ns: SatisfactoryPlus.Modules
+  key: SlugMutations.Name
+  source: Slug Mutations
+description:
+  ns: SatisfactoryPlus.Modules
+  key: SlugMutations.Description
+  source: Some wild Power Slugs become White, Lime, Turquoise or Red Slugs. Collecting one gives five DNA capsules of its colour. Use the DNA to make Slug Eggs or Power Fragments. Purple Power Slugs are more likely to produce rarer variants. Disabling this module removes wild mutations and their DNA recipes.
+defaultEnabled: true

@@ -9,5 +9,6 @@ name:
 description:
   ns: SatisfactoryPlus.Modules
   key: Weaving.Description
-  source: Adds the Weaving Machine. It weaves Cotton into Fabric and Leaves and takes over Carbon Mesh from the Assembler. A KMods Coupon delivery in Tier 5 unlocks Mycelia Fabric. Turned off, Carbon Mesh stays in the Assembler.
+  source: Adds the Weaving Machine. Weave Cotton and Mycelia into Fabric and Leaves, or make Carbon Mesh using less Carbon Dust than the Assembler. A Tier 5 delivery unlocks Mycelia Fabric.
 defaultEnabled: false
+experimental: true

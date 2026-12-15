@@ -38,8 +38,12 @@ Satisfactory Plus Addons supplies optional content modules for Satisfactory Plus
 
 - Delivery Fluids adds fluids to repeatable contracts from Tier 6 and selected contracts in Tiers 9 and 10. At the HUB, Leading-edge Production requires 250 m³ of Sulfuric Acid and Stellar Genesis requires 500 m³ of Nitric Acid. Unlock the corresponding acid recipe, FaxIT Core, Data Storage Disk, Solid Transfer, Fluid Transport and the HUB Adapter. Connect the adapter to your FaxIT network and supply the acid through a Fluid Scanner. The module is enabled by default. Disabling it removes these extra requirements.
   Existing saves keep their earlier payments. An unfinished milestone, including one already selected at the HUB, may also require the new fluid. Completed milestones and Space Elevator phases stay unchanged.
-- Industrial Fermentation adds the Fermenter, recipes for turning crops into Bioethanol and Spent Mash, and new Farming research. It is disabled by default. Enable it in Content Modifiers when starting a new game.
-- Weaving adds the Weaving Machine, unlocked with Fabric in the MAM farming research. It weaves Cotton into Fabric and Leaves and makes Carbon Mesh from Carbon Dust and Heavy Oil Residue in place of the Assembler. A KMods Coupon delivery in Tier 5 unlocks the alternate recipe Mycelia Fabric. It is disabled by default; without it, Carbon Mesh stays in the Assembler.
+- Industrial Fermentation turns crops into Bioethanol and Spent Mash. Farming research offers three groups of alternate recipes. Players who purchased the previous research keep all 17 recipes.
+- Weaving unlocks the Weaving Machine with Fabric in Farming research. It turns Cotton and Mycelia into Fabric and Leaves. The Tier 5 Mycelia Fabric delivery no longer costs a coupon. Carbon Mesh can be made in either the Assembler or the Weaving Machine.
+- Slug Mutations adds White, Lime, Turquoise and Red Power Slugs to the wild. Collecting one gives five DNA capsules of its colour. Slug research unlocks eight recipes that turn this DNA into Slug Eggs at the Craft Bench or Power Fragments in an Assembler. The module is enabled by default. Disabling it removes wild mutations and their DNA recipes.
+- Solar Tower and Icarus are separate experimental modules. They unlock through Tier 6 and Tier 9 deliveries respectively and require no new resource nodes. Modular Reactor remains unavailable while cooling and waste handling are being tested.
+
+Fermentation, Weaving, Solar Tower and Icarus are off by default. Enable them individually in Content Modifiers when starting a new game.
 
 {{GALLERY}}
 

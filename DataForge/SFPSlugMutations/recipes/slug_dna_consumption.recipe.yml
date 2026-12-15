@@ -1,0 +1,146 @@
+type: recipe
+recipes:
+  - id: Recipe_DNAToEgg_White
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.DNAToEggWhite.Name
+        source: White Slug Egg
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+          Amount: 25
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
+          Amount: 5
+      mProduct:
+        - ItemClass: /KLib/Assets/Buildings/SlugHatching/Desc/Eggs/EggDesc_EggWhite.EggDesc_EggWhite_C
+          Amount: 1
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/-Shared/WorkBench/BP_WorkBenchComponent.BP_WorkBenchComponent_C
+  - id: Recipe_DNAToEgg_Lime
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.DNAToEggLime.Name
+        source: Lime Slug Egg
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+          Amount: 25
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
+          Amount: 5
+      mProduct:
+        - ItemClass: /KLib/Assets/Buildings/SlugHatching/Desc/Eggs/EggDesc_Lime.EggDesc_Lime_C
+          Amount: 1
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/-Shared/WorkBench/BP_WorkBenchComponent.BP_WorkBenchComponent_C
+  - id: Recipe_DNAToEgg_Turquoise
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.DNAToEggTurquoise.Name
+        source: Turquoise Slug Egg
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
+          Amount: 25
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
+          Amount: 5
+      mProduct:
+        - ItemClass: /KLib/Assets/Buildings/SlugHatching/Desc/Eggs/EggDesc_Turquise.EggDesc_Turquise_C
+          Amount: 1
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/-Shared/WorkBench/BP_WorkBenchComponent.BP_WorkBenchComponent_C
+  - id: Recipe_DNAToEgg_Red
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.DNAToEggRed.Name
+        source: Red Slug Egg
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
+          Amount: 15
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
+          Amount: 5
+      mProduct:
+        - ItemClass: /KLib/Assets/Buildings/SlugHatching/Desc/Eggs/EggDesc_Red.EggDesc_Red_C
+          Amount: 1
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/-Shared/WorkBench/BP_WorkBenchComponent.BP_WorkBenchComponent_C
+  - id: Recipe_Assembler_PowerFragment_White
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.AssemblerPowerFragmentWhite.Name
+        source: Power Fragment (White DNA)
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Diamond/Desc_Diamond.Desc_Diamond_C
+          Amount: 4
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Parts/PowerShardCrystal/Desc_PowerShardCrystal.Desc_PowerShardCrystal_C
+          Amount: 2
+      mManufactoringDuration: 12.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C
+  - id: Recipe_Assembler_PowerFragment_Lime
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.AssemblerPowerFragmentLime.Name
+        source: Power Fragment (Lime DNA)
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Diamond/Desc_Diamond.Desc_Diamond_C
+          Amount: 4
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Parts/PowerShardCrystal/Desc_PowerShardCrystal.Desc_PowerShardCrystal_C
+          Amount: 3
+      mManufactoringDuration: 12.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C
+  - id: Recipe_Assembler_PowerFragment_Turquoise
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.AssemblerPowerFragmentTurquoise.Name
+        source: Power Fragment (Turquoise DNA)
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Diamond/Desc_Diamond.Desc_Diamond_C
+          Amount: 5
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Parts/PowerShardCrystal/Desc_PowerShardCrystal.Desc_PowerShardCrystal_C
+          Amount: 4
+      mManufactoringDuration: 12.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C
+  - id: Recipe_Assembler_PowerFragment_Red
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Recipe.AssemblerPowerFragmentRed.Name
+        source: Power Fragment (Red DNA)
+      mIngredients:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Diamond/Desc_Diamond.Desc_Diamond_C
+          Amount: 6
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Parts/PowerShardCrystal/Desc_PowerShardCrystal.Desc_PowerShardCrystal_C
+          Amount: 5
+      mManufactoringDuration: 12.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C

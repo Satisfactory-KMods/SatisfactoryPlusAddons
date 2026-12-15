@@ -1,0 +1,9 @@
+# 0.6 m³ every 0.1 seconds gives 360 m³/min during daylight.
+type: cdo
+patches:
+  - target: /RefinedPower/Buildables/Icarus/Build_RP_Icarus_Receiver.Build_RP_Icarus_Receiver_C
+    properties:
+      mWaterClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
+      mSteamClass: /KLib/Assets/Ressources/Raw/Gas/Desc_Gas_Steam_Hot.Desc_Gas_Steam_Hot_C
+      mWaterConsume: 600
+      mSteamProduction: 600

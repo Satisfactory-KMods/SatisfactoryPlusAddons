@@ -1,0 +1,16 @@
+type: localization
+namespace: SatisfactoryPlus.Delivery
+culture: de
+entries:
+  CobaltWorkshop.ContactStamping.Name:
+    source: Contact Stamping
+    text: Kontakte stanzen
+  CobaltWorkshop.ContactStamping.Description:
+    source: Supply the workshop with cobalt plates, tinned wire and circuit boards. Unlocks Cobalt Angle Contacts and the Contact Connector recipe.
+    text: Liefere Kobaltplatten, verzinnten Draht und Platinen an die Werkstatt. Damit schaltest du Kobalt-Winkelkontakte und das Rezept „Highspeed-Anschluss mit Winkelkontakten“ frei.
+  CobaltWorkshop.MagneticDrive.Name:
+    source: Magnetic Drive Assembly
+    text: Magnetantrieb montieren
+  CobaltWorkshop.MagneticDrive.Description:
+    source: Deliver high-speed connectors and magnetic cores. Unlocks Cobalt Magnet Yokes and the Yoke Motor recipe.
+    text: Liefere Highspeed-Anschlüsse und Magnetkerne. Damit schaltest du Kobalt-Magnetjoche und das Rezept „Motor mit Magnetjoch“ frei.

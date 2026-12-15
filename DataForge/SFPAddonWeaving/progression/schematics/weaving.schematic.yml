@@ -5,7 +5,7 @@ schematics:
     recipes:
       - /KLib/Assets/Buildings/WeavingMachine/Recipe_WeavingMachine.Recipe_WeavingMachine_C
       - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_WovenFabric
-  - class: /RefinedPower/Schematics/Schematic_RP_7_2.Schematic_RP_7_2_C
+  - class: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_1.Schematic_SF+_T5_1_C
     register: false
     recipes:
       - /KDataForge/Gen/SFPAddonWeaving.Gen_SFPAddonWeaving_Recipe_Weaving_CarbonMesh

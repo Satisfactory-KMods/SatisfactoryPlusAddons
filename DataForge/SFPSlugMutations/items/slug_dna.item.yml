@@ -1,0 +1,78 @@
+type: item
+items:
+  - id: Desc_EggDNA_White
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.White.Name
+        source: Slug DNA - White
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.White.Description
+        source: Genetic material collected from a wild White Slug mutation. Each mutation yields five DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments.
+      mStackSize: SS_HUGE
+      mForm: RF_SOLID
+      mResourceSinkPoints: 40
+      mCanBeDiscarded: true
+      mCategory: /Game/FactoryGame/Resource/ItemCategories/Cat_Other.Cat_Other_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_White.Icon_EggDNA_White
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_White.Icon_EggDNA_White
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_White.SM_DNA_Slug_White
+  - id: Desc_EggDNA_Lime
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Lime.Name
+        source: Slug DNA - Lime
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Lime.Description
+        source: Genetic material collected from a wild Lime Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments.
+      mStackSize: SS_HUGE
+      mForm: RF_SOLID
+      mResourceSinkPoints: 60
+      mCanBeDiscarded: true
+      mCategory: /Game/FactoryGame/Resource/ItemCategories/Cat_Other.Cat_Other_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Lime.Icon_EggDNA_Lime
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Lime.Icon_EggDNA_Lime
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Lime.SM_DNA_Slug_Lime
+  - id: Desc_EggDNA_Turquoise
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Turquoise.Name
+        source: Slug DNA - Turquoise
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Turquoise.Description
+        source: Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments.
+      mStackSize: SS_HUGE
+      mForm: RF_SOLID
+      mResourceSinkPoints: 80
+      mCanBeDiscarded: true
+      mCategory: /Game/FactoryGame/Resource/ItemCategories/Cat_Other.Cat_Other_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Turquoise.Icon_EggDNA_Turquoise
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Turquoise.Icon_EggDNA_Turquoise
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Turquoise.SM_DNA_Slug_Turquoise
+  - id: Desc_EggDNA_Red
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Red.Name
+        source: Slug DNA - Red
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugDNA.Red.Description
+        source: Genetic material collected from a wild Red Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments.
+      mStackSize: SS_HUGE
+      mForm: RF_SOLID
+      mResourceSinkPoints: 100
+      mCanBeDiscarded: true
+      mCategory: /Game/FactoryGame/Resource/ItemCategories/Cat_Other.Cat_Other_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Red.Icon_EggDNA_Red
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/EggDNA/UI/Icon_EggDNA_Red.Icon_EggDNA_Red
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Red.SM_DNA_Slug_Red

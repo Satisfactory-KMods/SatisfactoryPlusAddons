@@ -1,0 +1,16 @@
+type: schematic
+schematics:
+  - class: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Slugs/Schematic_Trees_Slugs_2_2_NEW.Schematic_Trees_Slugs_2_2_NEW_C
+    register: false
+    recipes:
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_White
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_Assembler_PowerFragment_White
+  - class: /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Slugs/Schematic_Trees_Slugs_2_3_NEW.Schematic_Trees_Slugs_2_3_NEW_C
+    register: false
+    recipes:
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Lime
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Turquoise
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Red
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_Assembler_PowerFragment_Lime
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_Assembler_PowerFragment_Turquoise
+      - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_Assembler_PowerFragment_Red

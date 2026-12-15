@@ -6,7 +6,7 @@ patches:
       $op: append
       value:
       - ItemClass: /Game/FactoryGame/Resource/Parts/SulfuricAcid/Desc_SulfuricAcid.Desc_SulfuricAcid_C
-        Amount: 3500000
+        Amount: 1750000
     mTaskDependencies:
       $op: append
       value:
@@ -23,7 +23,7 @@ patches:
       $op: append
       value:
       - ItemClass: /Game/FactoryGame/Resource/Parts/SulfuricAcid/Desc_SulfuricAcid.Desc_SulfuricAcid_C
-        Amount: 3500000
+        Amount: 1750000
     mTaskDependencies:
       $op: append
       value:
@@ -40,7 +40,7 @@ patches:
       $op: append
       value:
       - ItemClass: /Game/FactoryGame/Resource/Parts/SulfuricAcid/Desc_SulfuricAcid.Desc_SulfuricAcid_C
-        Amount: 3500000
+        Amount: 1750000
     mTaskDependencies:
       $op: append
       value:

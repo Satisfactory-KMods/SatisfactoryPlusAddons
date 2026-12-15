@@ -1,0 +1,14 @@
+type: recipe
+recipes:
+  - class: /RefinedPower/Buildables/Icarus/Recipe_RP_Icarus_Receiver.Recipe_RP_Icarus_Receiver_C
+    register: true
+  - class: /RefinedPower/Buildables/Icarus/RailGun/Recipe_RP_Icarus_RailGun.Recipe_RP_Icarus_RailGun_C
+    register: true
+  - class: /RefinedPower/Resource/Parts/Icarus/RepairKit1/Recipe_RP_Icarus_RepairKit1.Recipe_RP_Icarus_RepairKit1_C
+    register: true
+  - class: /RefinedPower/Resource/Parts/Icarus/RepairKit2/Recipe_RP_Icarus_RepairKit2.Recipe_RP_Icarus_RepairKit2_C
+    register: true
+  - class: /RefinedPower/Resource/Parts/Icarus/RepairKit3/Recipe_RP_Icarus_RepairKit3.Recipe_RP_Icarus_RepairKit3_C
+    register: true
+  - class: /RefinedPower/Resource/Parts/Icarus/RepairKit4/Recipe_RP_Icarus_RepairKit4.Recipe_RP_Icarus_RepairKit4_C
+    register: true

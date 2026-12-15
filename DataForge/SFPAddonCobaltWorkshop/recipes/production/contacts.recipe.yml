@@ -1,0 +1,42 @@
+type: recipe
+recipes:
+  - id: Recipe_CobaltWorkshop_1
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Recipe.CobaltAngleContacts.Name
+        source: Cobalt Angle Contacts
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_CobaltPlates.Desc_CobaltPlates_C
+          Amount: 1
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Wires/Desc_TinnedWire.Desc_TinnedWire_C
+          Amount: 2
+      mProduct:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C
+          Amount: 2
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/AssemblerMk1/Build_AssemblerMk1.Build_AssemblerMk1_C
+  - id: Recipe_CobaltWorkshop_2
+    properties:
+      mDisplayNameOverride: true
+      mDisplayName:
+        ns: SFPAddonCobaltWorkshop
+        key: Recipe.ContactConnector.Name
+        source: Contact Connector
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/CobaltComponents/Desc_CobaltAngleContacts.Desc_CobaltAngleContacts_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedWire/Desc_HighSpeedWire.Desc_HighSpeedWire_C
+          Amount: 12
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Plastic/Desc_Plastic.Desc_Plastic_C
+          Amount: 1
+      mProduct:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
+          Amount: 1
+      mManufactoringDuration: 6.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C

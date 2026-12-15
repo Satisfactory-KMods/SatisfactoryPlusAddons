@@ -18,6 +18,3 @@ recipes:
       mManufactoringDuration: 6.0
       mProducedIn:
         - /KLib/Assets/Buildings/WeavingMachine/Build_WeavingMachine.Build_WeavingMachine_C
-remove:
-  # The Weaving Machine takes over Carbon Mesh while the module is on.
-  - /SatisfactoryPlus/Content/Recipes/Assembler/Recipe_Assembler_CarbonMesh.Recipe_Assembler_CarbonMesh_C

@@ -1,0 +1,13 @@
+ref: SFPAddonIcarus
+name: Icarus
+version: 1.0.0
+description: Optional Icarus module for Satisfactory Plus.
+contributer: Kyri123
+enabled: true
+dependencies:
+  - SatisfactoryPlusDataForge
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - KLib
+    - RefinedPower

@@ -1,0 +1,29 @@
+# Keep research slot 0. Use the water pump and coolant milestones for 1 and 2.
+# Absent indices 3 and 4 keep steam and automatic fuel feeding locked.
+type: cdo
+patches:
+  - target: /RefinedPower/Buildables/Factory/ModularReactor/Foundation/Build_RP_MR_Foundation.Build_RP_MR_Foundation_C
+    properties:
+      mResearchSchematics:
+        - /RefinedPower/Schematics/MAM/MAM_RP_MR_1.MAM_RP_MR_1_C
+        - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T4/Schematic_SF+_T4_3.Schematic_SF+_T4_3_C
+        - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_1.Schematic_SF+_T7_1_C
+  - target: /RefinedPower/Buildables/Factory/ModularReactor/SupportRing/Build_RP_MR_SupportRing.Build_RP_MR_SupportRing_C
+    properties:
+      mPowerProduction: 5000.0
+      mWaterFluidClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
+      mCoolantFluidClass: /KLib/Assets/Ressources/Raw/Fluids/Desc_CoolingWater.Desc_CoolingWater_C
+      mWasteItemClass: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_NuclearWaste.Desc_NuclearWaste_C
+      mFuelItemClass:
+        /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C:
+          mItemClass: /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C
+          mHeat: 500.0
+  - target: /RefinedPower/Buildables/Factory/ModularReactor/IORing/Build_RP_MR_IORing_External.Build_RP_MR_IORing_External_C
+    properties:
+      mWaterFluidClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
+      mCoolantFluidClass: /KLib/Assets/Ressources/Raw/Fluids/Desc_CoolingWater.Desc_CoolingWater_C
+      mWasteItemClass: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_NuclearWaste.Desc_NuclearWaste_C
+      mFuelItemClass:
+        /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C:
+          mItemClass: /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C
+          mHeat: 500.0

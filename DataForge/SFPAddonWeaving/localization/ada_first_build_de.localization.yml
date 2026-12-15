@@ -1,0 +1,16 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_FirstBuild_Weaving.Title:
+    source: Weaving Machine
+    text: Webmaschine
+  MSG_SFP_FirstBuild_Weaving.Body:
+    source: Weaving Machine installed. Weaving cotton into Fabric also produces Leaves. Allow the Leaves to back up, and the machine will stop producing Fabric. The trees have had their revenge.
+    text: Webmaschine installiert. Beim Weben von Stoff aus Baumwolle fallen auch Blätter an. Wenn sich die Blätter stauen, stellt die Maschine die Stoffproduktion ein. Die Bäume haben sich gerächt.
+  MSG_SFP_FirstBuild_Weaving.Subtitle_001:
+    source: Weaving Machine installed. Weaving cotton into Fabric also produces Leaves.
+    text: Webmaschine installiert. Beim Weben von Stoff aus Baumwolle fallen auch Blätter an.
+  MSG_SFP_FirstBuild_Weaving.Subtitle_002:
+    source: Allow the Leaves to back up, and the machine will stop producing Fabric. The trees have had their revenge.
+    text: Wenn sich die Blätter stauen, stellt die Maschine die Stoffproduktion ein. Die Bäume haben sich gerächt.

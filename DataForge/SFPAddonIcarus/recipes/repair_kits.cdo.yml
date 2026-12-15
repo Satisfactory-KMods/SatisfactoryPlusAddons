@@ -1,0 +1,63 @@
+# Each manufacturer supplies one kit every 20 seconds on average.
+type: cdo
+patches:
+  - target: /RefinedPower/Resource/Parts/Icarus/RepairKit1/Recipe_RP_Icarus_RepairKit1.Recipe_RP_Icarus_RepairKit1_C
+    properties:
+      mIngredients:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/AluminumCasing/Desc_AluminumCasing.Desc_AluminumCasing_C
+          Amount: 8
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Cable/Desc_Cable.Desc_Cable_C
+          Amount: 8
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Rubber/Desc_Rubber.Desc_Rubber_C
+          Amount: 4
+      mProduct:
+        - ItemClass: /RefinedPower/Resource/Parts/Icarus/RepairKit1/Desc_RP_Icarus_RepairKit1.Desc_RP_Icarus_RepairKit1_C
+          Amount: 2
+      mManufactoringDuration: 40.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C
+  - target: /RefinedPower/Resource/Parts/Icarus/RepairKit2/Recipe_RP_Icarus_RepairKit2.Recipe_RP_Icarus_RepairKit2_C
+    properties:
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/Parts/PhotovoltaicCell/Desc_PhotovoltaicCell.Desc_PhotovoltaicCell_C
+          Amount: 4
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
+          Amount: 4
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CopperSheet/Desc_CopperSheet.Desc_CopperSheet_C
+          Amount: 6
+      mProduct:
+        - ItemClass: /RefinedPower/Resource/Parts/Icarus/RepairKit2/Desc_RP_Icarus_RepairKit2.Desc_RP_Icarus_RepairKit2_C
+          Amount: 2
+      mManufactoringDuration: 40.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C
+  - target: /RefinedPower/Resource/Parts/Icarus/RepairKit3/Recipe_RP_Icarus_RepairKit3.Recipe_RP_Icarus_RepairKit3_C
+    properties:
+      mIngredients:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Battery/Desc_Battery.Desc_Battery_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/HighSpeedConnector/Desc_HighSpeedConnector.Desc_HighSpeedConnector_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+          Amount: 4
+      mProduct:
+        - ItemClass: /RefinedPower/Resource/Parts/Icarus/RepairKit3/Desc_RP_Icarus_RepairKit3.Desc_RP_Icarus_RepairKit3_C
+          Amount: 2
+      mManufactoringDuration: 40.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C
+  - target: /RefinedPower/Resource/Parts/Icarus/RepairKit4/Recipe_RP_Icarus_RepairKit4.Recipe_RP_Icarus_RepairKit4_C
+    properties:
+      mIngredients:
+        - ItemClass: /KLib/Assets/Parts/Production/CateriumHeatsink/Desc_CateriumHeatsink.Desc_CateriumHeatsink_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoardHighSpeed/Desc_CircuitBoardHighSpeed.Desc_CircuitBoardHighSpeed_C
+          Amount: 1
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CrystalOscillator/Desc_CrystalOscillator.Desc_CrystalOscillator_C
+          Amount: 1
+      mProduct:
+        - ItemClass: /RefinedPower/Resource/Parts/Icarus/RepairKit4/Desc_RP_Icarus_RepairKit4.Desc_RP_Icarus_RepairKit4_C
+          Amount: 2
+      mManufactoringDuration: 40.0
+      mProducedIn:
+        - /Game/FactoryGame/Buildable/Factory/ManufacturerMk1/Build_ManufacturerMk1.Build_ManufacturerMk1_C

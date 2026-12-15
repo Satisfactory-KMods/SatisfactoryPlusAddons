@@ -1,0 +1,16 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_FirstBuild_WaterDam.Title:
+    source: Water Dam
+    text: Staudamm
+  MSG_SFP_FirstBuild_WaterDam.Body:
+    source: Water Dam constructed. Select Water and Power mode if you also need to extract water. Gravity will continue to supply the downward motion at no additional cost.
+    text: Staudamm errichtet. Wähle den Modus für Wasser und Strom, wenn du auch Wasser entnehmen möchtest. Die Schwerkraft sorgt weiterhin ohne Aufpreis für die Abwärtsbewegung.
+  MSG_SFP_FirstBuild_WaterDam.Subtitle_001:
+    source: Water Dam constructed. Select Water and Power mode if you also need to extract water.
+    text: Staudamm errichtet. Wähle den Modus für Wasser und Strom, wenn du auch Wasser entnehmen möchtest.
+  MSG_SFP_FirstBuild_WaterDam.Subtitle_002:
+    source: Gravity will continue to supply the downward motion at no additional cost.
+    text: Die Schwerkraft sorgt weiterhin ohne Aufpreis für die Abwärtsbewegung.

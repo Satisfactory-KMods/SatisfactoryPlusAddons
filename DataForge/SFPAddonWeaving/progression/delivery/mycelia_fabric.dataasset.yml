@@ -12,6 +12,8 @@ assets:
       bRequireAllParents: true
       mRequiredParentCompletions: 1
       bIsEndless: false
+      mAdaMessages:
+        - Message_ADA_MSG_SFP_Delivery_MyceliaFabric
       mName:
         ns: SatisfactoryPlus.Delivery
         key: Weaving.MyceliaFabric.Name
@@ -20,10 +22,8 @@ assets:
         ns: SatisfactoryPlus.Delivery
         key: Weaving.MyceliaFabric.Description
         source: 'Unlocks the Weaving Machine recipe Alternate: Mycelia Fabric. Mycelia and water, woven into fabric.'
-      mIcon: /KLib/Assets/Parts/Coupon/Icon_KmodsCoupon.Icon_KmodsCoupon
+      mIcon: /Game/FactoryGame/Resource/Parts/GenericBiomass/UI/IconDesc_Fabric_256.IconDesc_Fabric_256
       mCosts:
-        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
-          Amount: 1
         - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C
           Amount: 300
         - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C

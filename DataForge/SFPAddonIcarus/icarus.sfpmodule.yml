@@ -1,0 +1,15 @@
+type: sfpmodule
+category: Power
+id: Icarus
+icon: /RefinedPower/Buildables/Icarus/Icon_RP_Icarus_Receiver.Icon_RP_Icarus_Receiver
+name:
+  ns: SatisfactoryPlus.Modules
+  key: Icarus.Name
+  source: Icarus
+description:
+  ns: SatisfactoryPlus.Modules
+  key: Icarus.Description
+  source: Unlock the Icarus receiver, supply launcher and four repair kits through a Tier 9 Delivery. Keep all four
+    reserves supplied, even at night. The receiver converts water into hot steam during daylight.
+defaultEnabled: false
+experimental: true

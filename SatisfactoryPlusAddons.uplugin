@@ -23,7 +23,7 @@
     },
     {
       "Name": "KDataForge",
-      "SemVersion": ">=2026.3.468",
+      "SemVersion": ">=2026.4.653",
       "Enabled": true
     }
   ],

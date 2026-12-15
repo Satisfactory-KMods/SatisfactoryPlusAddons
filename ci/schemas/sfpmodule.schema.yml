@@ -57,6 +57,10 @@ properties:
   defaultEnabled:
     type: boolean
     default: false
+  experimental:
+    type: boolean
+    default: false
+    description: Marks the module as experimental in the content picker without changing selection or saved IDs.
 $defs:
   id:
     type: string

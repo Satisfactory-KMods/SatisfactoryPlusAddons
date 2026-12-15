@@ -1,0 +1,10 @@
+type: localization
+namespace: SatisfactoryPlus.Modules
+culture: de
+entries:
+  CobaltWorkshop.Name:
+    source: Cobalt Workshop
+    text: Kobaltwerkstatt
+  CobaltWorkshop.Description:
+    source: Stamp cobalt contacts for high-speed connectors and motors. Split production between both assembly lines as demand changes.
+    text: Stanze Kobaltkontakte für Highspeed-Anschlüsse und Motoren. Verteile die Kontakte je nach Bedarf auf beide Montagelinien.

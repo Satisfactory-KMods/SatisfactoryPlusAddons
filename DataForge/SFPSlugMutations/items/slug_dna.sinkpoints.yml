@@ -1,0 +1,11 @@
+type: sinkpoints
+track: Exploration
+entries:
+  - item: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+    points: 40
+  - item: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+    points: 60
+  - item: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
+    points: 80
+  - item: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
+    points: 100

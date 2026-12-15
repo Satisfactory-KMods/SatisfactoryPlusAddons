@@ -1,0 +1,16 @@
+type: localization
+namespace: SFP_ADA
+culture: de
+entries:
+  MSG_SFP_FirstBuild_SlugMutations.Title:
+    source: Power Slug Variants
+    text: Varianten der Energieschnecke
+  MSG_SFP_FirstBuild_SlugMutations.Body:
+    source: Fluid Tank Module installed. Check the egg's fluid requirements before filling the tank. While collecting specimens, look for white, lime, turquoise and red Power Slugs. They also occur in the wild.
+    text: Flüssigkeitstankmodul installiert. Prüfe vor dem Befüllen, welche Flüssigkeit das Ei benötigt. Achte beim Sammeln auf weiße, hellgrüne, türkise und rote Energieschnecken. Sie kommen auch in freier Wildbahn vor.
+  MSG_SFP_FirstBuild_SlugMutations.Subtitle_001:
+    source: Fluid Tank Module installed. Check the egg's fluid requirements before filling the tank.
+    text: Flüssigkeitstankmodul installiert. Prüfe vor dem Befüllen, welche Flüssigkeit das Ei benötigt.
+  MSG_SFP_FirstBuild_SlugMutations.Subtitle_002:
+    source: While collecting specimens, look for white, lime, turquoise and red Power Slugs. They also occur in the wild.
+    text: Achte beim Sammeln auf weiße, hellgrüne, türkise und rote Energieschnecken. Sie kommen auch in freier Wildbahn vor.
