@@ -2,3 +2,15 @@ type: recipe
 recipes:
   - class: /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_DimensionalAssembler.Recipe_CS_DimensionalAssembler_C
     register: true
+    properties:
+      mIngredients:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_4.Desc_SpaceElevatorPart_4_C
+          Amount: 4
+        - ItemClass: /Game/FactoryGame/Resource/Parts/SpaceElevatorParts/Desc_SpaceElevatorPart_5.Desc_SpaceElevatorPart_5_C
+          Amount: 2
+        - ItemClass: /Game/FactoryGame/Resource/Parts/Computer/Desc_Computer.Desc_Computer_C
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/CircuitBoard/Desc_CircuitBoard.Desc_CircuitBoard_C
+          Amount: 40
+        - ItemClass: /Game/FactoryGame/Prototype/WAT/Desc_WAT2.Desc_WAT2_C
+          Amount: 1

@@ -1,0 +1,13 @@
+type: cdo
+patches:
+  - target:
+      - /SatisfactoryPlus/Content/SchematicManager/Alternative/RadioControlSystem/Recipe_Alternative_RadioControlSystem.Recipe_Alternative_RadioControlSystem_C
+      - /SatisfactoryPlus/Content/Recipes/OilRefinery/Recipe_OilRefinery_Radiator.Recipe_OilRefinery_Radiator_C
+      - /SatisfactoryPlus/Content/Recipes/ChemicalReactor/Recipe_ChemReac_LeadBattery.Recipe_ChemReac_LeadBattery_C
+      - /SatisfactoryPlus/Content/Recipes/Blender/Recipe_Blender_CoolingSystem.Recipe_Blender_CoolingSystem_C
+      - /SatisfactoryPlus/Content/Recipes/OilRefinery/Recipe_OilRefinery_Titaniumtetrachlorid.Recipe_OilRefinery_Titaniumtetrachlorid_C
+    properties:
+      mGameplayTags:
+        $op: append
+        value:
+          - KMods.Recipe.ExcludeDimensionalAssembler

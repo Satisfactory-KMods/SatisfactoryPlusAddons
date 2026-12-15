@@ -1,10 +1,9 @@
-# Keep disabled until the waste output and coolant adapter pass live verification.
 ref: SFPAddonModularReactor
 name: Modular Reactor
 version: 1.0.0
 description: Optional Modular Reactor module for Satisfactory Plus.
 contributer: Kyri123
-enabled: false
+enabled: true
 dependencies:
   - SatisfactoryPlusDataForge
 conditions:

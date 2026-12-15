@@ -3,7 +3,9 @@ name: Dimensional Assembler
 version: 0.1.0
 description: Optional FaxIT Dimensional Assembler module for Satisfactory Plus.
 contributer: Kyri123
-enabled: false
+enabled: true
+# Match generated recipes after the standard-priority packs have registered their producers.
+priority: -1
 dependencies:
   - SatisfactoryPlusDataForge
 conditions:

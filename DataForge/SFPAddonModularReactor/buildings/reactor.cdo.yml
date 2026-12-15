@@ -22,6 +22,8 @@ patches:
     properties:
       mWaterFluidClass: /Game/FactoryGame/Resource/RawResources/Water/Desc_Water.Desc_Water_C
       mCoolantFluidClass: /KLib/Assets/Ressources/Raw/Fluids/Desc_CoolingWater.Desc_CoolingWater_C
+      # The external ring uses this class for both sides of the output transfer.
+      mEmptyCanisterItemClass: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_NuclearWaste.Desc_NuclearWaste_C
       mWasteItemClass: /Game/FactoryGame/Resource/Parts/NuclearWaste/Desc_NuclearWaste.Desc_NuclearWaste_C
       mFuelItemClass:
         /Game/FactoryGame/Resource/Parts/NuclearFuelRod/Desc_NuclearFuelRod.Desc_NuclearFuelRod_C:

@@ -9,5 +9,10 @@ name:
 description:
   ns: SatisfactoryPlus.Modules
   key: DimensionalAssembler.Description
-  source: Adds the Dimensional Assembler to the FaxIT research tree after Fluid Transport. It crafts unlocked factory recipes directly from and into a cabled FaxIT Nexus at 1.5x speed for 200 MW, using 5 network slots and no belts or pipes. Turned off, the research node and build recipe stay hidden.
+  source: >-
+    Research the Dimensional Assembler in FaxIT after Fluid Transport and Tier 9 Quantum Encoding.
+    It draws 200 MW and uses five Nexus slots to craft eligible recipes at twice the usual speed
+    without belts or pipes. If one Dimensional Assembler cannot produce, all Dimensional Assemblers
+    on that network pause until every machine is ready. Only the Dimensional Assembler can make Biochemical
+    Sculptors. Each takes eight ingredients and 90 seconds at 100% clock.
 defaultEnabled: false

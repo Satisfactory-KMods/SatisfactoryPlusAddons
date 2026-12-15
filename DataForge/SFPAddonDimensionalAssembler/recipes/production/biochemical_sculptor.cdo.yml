@@ -1,0 +1,24 @@
+type: cdo
+patches:
+  - target: /SatisfactoryPlus/Content/Recipes/Blender/Recipe_Blender_BiochemicalSculptor_10.Recipe_Blender_BiochemicalSculptor_10_C
+    properties:
+      mGameplayTags:
+        $op: append
+        value:
+          - KMods.Recipe.DimensionalAssemblerExclusive
+      # The Codex reads this exclusive route directly. Shared recipes use append_unique.
+      mProducedIn:
+        - /KLib/Assets/Buildings/Faxit/Build_CS_DimensionalAssembler.Build_CS_DimensionalAssembler_C
+      # 90 s base / 0.5 recipe speed. Machine speed and clock apply separately.
+      mManufactoringDuration: 180.0
+      mIngredients:
+        $op: append
+        value:
+          - ItemClass: /KLib/Assets/Parts/Production/Metal/Pipes/Desc_TitanPipe.Desc_TitanPipe_C
+            Amount: 3
+          - ItemClass: /Game/FactoryGame/Resource/Parts/CoolingSystem/Desc_CoolingSystem.Desc_CoolingSystem_C
+            Amount: 1
+          - ItemClass: /Game/FactoryGame/Resource/Parts/FicsiteMesh/Desc_FicsiteMesh.Desc_FicsiteMesh_C
+            Amount: 3
+          - ItemClass: /KLib/Assets/Parts/Production/TimeCrystal/Desc_TimeC_Case.Desc_TimeC_Case_C
+            Amount: 2

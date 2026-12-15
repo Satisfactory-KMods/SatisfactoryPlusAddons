@@ -1,0 +1,20 @@
+type: cdo
+patches:
+  # Some unpacking recipes also use Recipe.Package. Generated recipes can have no tag at all.
+  - ofClass: /Script/FactoryGame.FGRecipe
+    matchAssets: false
+    whereMode: OR
+    where:
+      - path: mGameplayTags
+        contains: Recipe.Package
+      - path: mGameplayTags
+        contains: Recipe.Unpackage
+      - path: mProducedIn[*]
+        equals: /Game/FactoryGame/Buildable/Factory/Packager/Build_Packager.Build_Packager_C
+      - path: mProducedIn[*]
+        equals: /AB_FluidExtras/FluidPacker/Build_AB_FluidPacker.Build_AB_FluidPacker_C
+    properties:
+      mGameplayTags:
+        $op: append
+        value:
+          - KMods.Recipe.ExcludeDimensionalAssembler

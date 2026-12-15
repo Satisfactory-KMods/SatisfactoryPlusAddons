@@ -1,0 +1,14 @@
+type: cdo
+patches:
+  - target: /KLib/Assets/Buildings/Faxit/Build_CS_DimensionalAssembler.Build_CS_DimensionalAssembler_C
+    properties:
+      mManufacturingSpeed: 2.0
+      mPowerConsumption: 200.0
+      mPowerConsumptionExponent: 1.321929
+      mProductionBoostPowerConsumptionExponent: 2.0
+      mMaxPotential: 1.0
+      mOverridePotentialShardSlots: true
+      mPotentialShardSlots: 3
+      mOverrideProductionShardSlotSize: true
+      mProductionShardSlotSize: 5
+      mProductionShardBoostMultiplier: 0.2

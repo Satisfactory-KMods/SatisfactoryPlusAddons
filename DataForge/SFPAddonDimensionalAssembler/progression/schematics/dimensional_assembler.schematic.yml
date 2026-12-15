@@ -7,7 +7,7 @@ schematics:
         ns: SatisfactoryPlus.Modules
         key: DimensionalAssembler.SchematicName
         source: Dimensional Assembly
-      mTechTier: 6
+      mTechTier: 9
       mTimeToComplete: 30.0
       mSchematicIcon:
         ResourceObject: /KLib/Assets/Buildings/Faxit/UI/Icons/IconDesc_CS_DimensionalAssembler_512.IconDesc_CS_DimensionalAssembler_512
@@ -27,6 +27,6 @@ schematics:
           mRequireAllSchematicsToBePurchased: true
           mSchematics:
             - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_4_10.Schematic_Faxit_4_10_C
-            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T6/Schematic_SF+_T6_3.Schematic_SF+_T6_3_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_1.Schematic_SF+_T9_1_C
     recipes:
       - /KLib/Assets/Buildings/Faxit/Recipes/Recipe_CS_DimensionalAssembler.Recipe_CS_DimensionalAssembler_C

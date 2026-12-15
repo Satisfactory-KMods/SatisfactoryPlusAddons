@@ -1,0 +1,13 @@
+type: cdo
+patches:
+  - ofClass: /Script/FactoryGame.FGRecipe
+    matchAssets: false
+    producedIn:
+      - /Game/FactoryGame/Buildable/Factory/Converter/Build_Converter.Build_Converter_C
+      - /Game/FactoryGame/Buildable/Factory/HadronCollider/Build_HadronCollider.Build_HadronCollider_C
+      - /Game/FactoryGame/Buildable/Factory/QuantumEncoder/Build_QuantumEncoder.Build_QuantumEncoder_C
+    properties:
+      mGameplayTags:
+        $op: append
+        value:
+          - KMods.Recipe.ExcludeDimensionalAssembler
