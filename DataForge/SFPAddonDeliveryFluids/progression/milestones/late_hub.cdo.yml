@@ -2,19 +2,6 @@ type: cdo
 patches:
 - target: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T8/Schematic_SF+_T8_2.Schematic_SF+_T8_2_C
   properties:
-    mSchematicDependencies:
-      $op: append
-      value:
-      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
-        properties:
-          mRequireAllSchematicsToBePurchased: true
-          mSchematics:
-          - /SatisfactoryPlus/Content/Delivery/Support/Capacity/Schematic_T02_delivery_hub_06.Schematic_T02_delivery_hub_06_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_3_2.Schematic_Faxit_3_2_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_3_3.Schematic_Faxit_3_3_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_1_5.Schematic_Faxit_1_5_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_4_10.Schematic_Faxit_4_10_C
-          - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_1.Schematic_SF+_T5_1_C
     mCost:
       $op: append
       value:
@@ -22,19 +9,6 @@ patches:
         Amount: 250000
 - target: /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T9/Schematic_SF+_T9_4.Schematic_SF+_T9_4_C
   properties:
-    mSchematicDependencies:
-      $op: append
-      value:
-      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
-        properties:
-          mRequireAllSchematicsToBePurchased: true
-          mSchematics:
-          - /SatisfactoryPlus/Content/Delivery/Support/Capacity/Schematic_T02_delivery_hub_06.Schematic_T02_delivery_hub_06_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_3_2.Schematic_Faxit_3_2_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_3_3.Schematic_Faxit_3_3_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_1_5.Schematic_Faxit_1_5_C
-          - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Faxit/Schematics/Schematic_Faxit_4_10.Schematic_Faxit_4_10_C
-          - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T7/Schematic_SF+_T7_4.Schematic_SF+_T7_4_C
     mCost:
       $op: append
       value:
