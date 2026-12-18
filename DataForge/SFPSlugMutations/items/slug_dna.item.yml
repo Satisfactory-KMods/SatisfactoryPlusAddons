@@ -10,7 +10,7 @@ items:
       mDescription:
         ns: SatisfactoryPlus.SlugMutations
         key: SlugDNA.White.Description
-        source: Genetic material collected from a wild White Slug mutation. Each mutation yields five DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments.
+        source: Genetic material collected from a wild White Slug mutation. Each mutation yields two DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments.
       mStackSize: SS_HUGE
       mForm: RF_SOLID
       mResourceSinkPoints: 40
@@ -29,7 +29,7 @@ items:
       mDescription:
         ns: SatisfactoryPlus.SlugMutations
         key: SlugDNA.Lime.Description
-        source: Genetic material collected from a wild Lime Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments.
+        source: Genetic material collected from a wild Lime Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments.
       mStackSize: SS_HUGE
       mForm: RF_SOLID
       mResourceSinkPoints: 60
@@ -48,7 +48,7 @@ items:
       mDescription:
         ns: SatisfactoryPlus.SlugMutations
         key: SlugDNA.Turquoise.Description
-        source: Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments.
+        source: Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments.
       mStackSize: SS_HUGE
       mForm: RF_SOLID
       mResourceSinkPoints: 80
@@ -67,7 +67,7 @@ items:
       mDescription:
         ns: SatisfactoryPlus.SlugMutations
         key: SlugDNA.Red.Description
-        source: Genetic material collected from a wild Red Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments.
+        source: Genetic material collected from a wild Red Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments.
       mStackSize: SS_HUGE
       mForm: RF_SOLID
       mResourceSinkPoints: 100

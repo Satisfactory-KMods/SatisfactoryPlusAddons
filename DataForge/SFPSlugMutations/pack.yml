@@ -1,7 +1,7 @@
 ref: SFPSlugMutations
 name: Slug Mutations
 version: 1.0.0
-description: Wild Power Slugs can mutate into White, Lime, Turquoise or Red Slugs. Collect each mutation for five DNA capsules of its colour.
+description: Wild Power Slugs can mutate into White, Lime, Turquoise or Red Slugs. Collect each mutation for two DNA capsules of its colour.
 contributer: Kyri123
 enabled: true
 dependencies:

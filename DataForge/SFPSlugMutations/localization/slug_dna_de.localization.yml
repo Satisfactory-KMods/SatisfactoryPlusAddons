@@ -6,26 +6,26 @@ entries:
     source: Slug DNA - White
     text: Schnecken-DNA - Weiß
   SlugDNA.White.Description:
-    source: Genetic material collected from a wild White Slug mutation. Each mutation yields five DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments.
-    text: Erbmaterial einer wilden weißen Schneckenmutation. Jede Mutation liefert beim Aufsammeln fünf DNA-Kapseln. Kann zu weißen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
+    source: Genetic material collected from a wild White Slug mutation. Each mutation yields two DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments.
+    text: Erbmaterial einer wilden weißen Schneckenmutation. Jede Mutation liefert beim Aufsammeln zwei DNA-Kapseln. Kann zu weißen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
   SlugDNA.Lime.Name:
     source: Slug DNA - Lime
     text: Schnecken-DNA - Hellgrün
   SlugDNA.Lime.Description:
-    source: Genetic material collected from a wild Lime Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments.
-    text: Erbmaterial einer wilden hellgrünen Schneckenmutation. Jede Mutation liefert beim Aufsammeln fünf DNA-Kapseln. Kann zu hellgrünen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
+    source: Genetic material collected from a wild Lime Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments.
+    text: Erbmaterial einer wilden hellgrünen Schneckenmutation. Jede Mutation liefert beim Aufsammeln zwei DNA-Kapseln. Kann zu hellgrünen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
   SlugDNA.Turquoise.Name:
     source: Slug DNA - Turquoise
     text: Schnecken-DNA - Türkis
   SlugDNA.Turquoise.Description:
-    source: Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments.
-    text: Erbmaterial einer wilden türkisen Schneckenmutation. Jede Mutation liefert beim Aufsammeln fünf DNA-Kapseln. Kann zu türkisen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
+    source: Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments.
+    text: Erbmaterial einer wilden türkisen Schneckenmutation. Jede Mutation liefert beim Aufsammeln zwei DNA-Kapseln. Kann zu türkisen Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
   SlugDNA.Red.Name:
     source: Slug DNA - Red
     text: Schnecken-DNA - Rot
   SlugDNA.Red.Description:
-    source: Genetic material collected from a wild Red Slug mutation. Each mutation yields five DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments.
-    text: Erbmaterial einer wilden roten Schneckenmutation. Jede Mutation liefert beim Aufsammeln fünf DNA-Kapseln. Kann zu roten Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
+    source: Genetic material collected from a wild Red Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments.
+    text: Erbmaterial einer wilden roten Schneckenmutation. Jede Mutation liefert beim Aufsammeln zwei DNA-Kapseln. Kann zu roten Schneckeneiern gezüchtet oder zu Energiefragmenten verarbeitet werden.
   Recipe.DNAToEggWhite.Name:
     source: White Slug Egg
     text: Weißes Schneckenei

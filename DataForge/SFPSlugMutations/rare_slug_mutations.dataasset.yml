@@ -21,7 +21,7 @@ assets:
     class: /Script/KAPI.KAPIWorldSlugMutationData
     properties:
       SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_Turquise.PDA_Slug_Turquise
-      Count: 6
+      Count: 10
       PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_Turquise.SlugDesc_Turquise_C
       ReplacementSources:
         - Blue
@@ -37,7 +37,7 @@ assets:
     class: /Script/KAPI.KAPIWorldSlugMutationData
     properties:
       SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_Red.PDA_Slug_Red
-      Count: 3
+      Count: 10
       PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_Red.SlugDesc_Red_C
       ReplacementSources:
         - Blue
