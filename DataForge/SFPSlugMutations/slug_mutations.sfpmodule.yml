@@ -9,5 +9,5 @@ name:
 description:
   ns: SatisfactoryPlus.Modules
   key: SlugMutations.Description
-  source: Some wild Power Slugs become White, Lime, Turquoise or Red Slugs. Collecting one gives two DNA capsules of its colour. Use the DNA to make Slug Eggs or Power Fragments. Purple Power Slugs are more likely to produce rarer variants. Disabling this module removes wild mutations and their DNA recipes.
+  source: Wild Power Slugs come in seven colours. With at least 35 slugs left, each colour gets at least five locations. The remaining draws use weights of 8 for Blue, Yellow and Purple, 2 for White and Lime, and 1 for Turquoise and Red. Each slug gives two DNA capsules. Disabling the module removes wild mutations and their DNA recipes.
 defaultEnabled: true

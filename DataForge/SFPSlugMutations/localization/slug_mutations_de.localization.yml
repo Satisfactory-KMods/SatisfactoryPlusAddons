@@ -6,5 +6,5 @@ entries:
     source: Slug Mutations
     text: Schneckenmutationen
   SlugMutations.Description:
-    source: Some wild Power Slugs become White, Lime, Turquoise or Red Slugs. Collecting one gives two DNA capsules of its colour. Use the DNA to make Slug Eggs or Power Fragments. Purple Power Slugs are more likely to produce rarer variants. Disabling this module removes wild mutations and their DNA recipes.
-    text: Manche wilden Energieschnecken werden zu weißen, hellgrünen, türkisen oder roten Schnecken. Beim Aufsammeln erhältst du zwei DNA-Kapseln ihrer Farbe. Aus der DNA kannst du Schneckeneier oder Energiefragmente herstellen. Bei violetten Energieschnecken treten seltenere Varianten häufiger auf. Wenn du das Modul deaktivierst, entfallen wilde Mutationen und ihre DNA-Rezepte.
+    source: Wild Power Slugs come in seven colours. With at least 35 slugs left, each colour gets at least five locations. The remaining draws use weights of 8 for Blue, Yellow and Purple, 2 for White and Lime, and 1 for Turquoise and Red. Each slug gives two DNA capsules. Disabling the module removes wild mutations and their DNA recipes.
+    text: Wilde Energieschnecken gibt es in sieben Farben. Bei mindestens 35 übrigen Schnecken erhält jede Farbe mindestens fünf Fundorte. Für die restlichen Fundorte gilt die Gewichtung 8 für Blau, Gelb und Lila, 2 für Weiß und Hellgrün und 1 für Türkis und Rot. Jede Schnecke liefert zwei DNA-Kapseln. Wenn du das Modul deaktivierst, entfallen wilde Mutationen und ihre DNA-Rezepte.

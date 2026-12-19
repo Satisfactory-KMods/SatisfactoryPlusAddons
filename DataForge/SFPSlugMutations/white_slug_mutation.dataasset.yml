@@ -4,10 +4,10 @@ assets:
     class: /Script/KAPI.KAPIWorldSlugMutationData
     properties:
       SlugData: /KLib/Assets/Buildings/SlugHatching/Desc/PDA/PDA_Slug_White.PDA_Slug_White
-      Count: 20
+      Count: 5
       PickupItem: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/SlugDesc_WhiteSlug.SlugDesc_WhiteSlug_C
       ReplacementSources:
         - Blue
         - Yellow
         - Purple
-      Chance: 0.01
+      Chance: 1.0
