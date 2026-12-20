@@ -50,3 +50,63 @@ entries:
   Recipe.AssemblerPowerFragmentRed.Name:
     source: Power Fragment (Red DNA)
     text: Energiefragment (Rote DNA)
+  SlugScanner.White.Name:
+    source: White Power Slug
+    text: Weiße Elektroschnecke
+  SlugScanner.White.Description:
+    source: Object Scanner signature for White Power Slug.
+    text: Objektscanner-Signatur für Weiße Elektroschnecke.
+  SlugScanner.White.ScanText:
+    source: White Power Slug
+    text: Weiße Elektroschnecke
+  SlugScanner.Lime.Name:
+    source: Lime Power Slug
+    text: Hellgrüne Elektroschnecke
+  SlugScanner.Lime.Description:
+    source: Object Scanner signature for Lime Power Slug.
+    text: Objektscanner-Signatur für Hellgrüne Elektroschnecke.
+  SlugScanner.Lime.ScanText:
+    source: Lime Power Slug
+    text: Hellgrüne Elektroschnecke
+  SlugScanner.Turquoise.Name:
+    source: Turquoise Power Slug
+    text: Türkise Elektroschnecke
+  SlugScanner.Turquoise.Description:
+    source: Object Scanner signature for Turquoise Power Slug.
+    text: Objektscanner-Signatur für Türkise Elektroschnecke.
+  SlugScanner.Turquoise.ScanText:
+    source: Turquoise Power Slug
+    text: Türkise Elektroschnecke
+  SlugScanner.Red.Name:
+    source: Red Power Slug
+    text: Rote Elektroschnecke
+  SlugScanner.Red.Description:
+    source: Object Scanner signature for Red Power Slug.
+    text: Objektscanner-Signatur für Rote Elektroschnecke.
+  SlugScanner.Red.ScanText:
+    source: Red Power Slug
+    text: Rote Elektroschnecke
+  Schematic.DNAResearch.White.Name:
+    source: DNA Research (White)
+    text: DNA-Forschung (Weiße Elektroschnecke)
+  Schematic.DNAResearch.White.Description:
+    source: Analyze White Power Slug DNA to craft eggs and unlock Object Scanner detection.
+    text: Analysiere DNA (Weiße Elektroschnecke), um Eier herzustellen und die Objektscanner-Erkennung freizuschalten.
+  Schematic.DNAResearch.Lime.Name:
+    source: DNA Research (Lime)
+    text: DNA-Forschung (Hellgrüne Elektroschnecke)
+  Schematic.DNAResearch.Lime.Description:
+    source: Analyze Lime Power Slug DNA to craft eggs and unlock Object Scanner detection.
+    text: Analysiere DNA (Hellgrüne Elektroschnecke), um Eier herzustellen und die Objektscanner-Erkennung freizuschalten.
+  Schematic.DNAResearch.Turquoise.Name:
+    source: DNA Research (Turquoise)
+    text: DNA-Forschung (Türkise Elektroschnecke)
+  Schematic.DNAResearch.Turquoise.Description:
+    source: Analyze Turquoise Power Slug DNA to craft eggs and unlock Object Scanner detection.
+    text: Analysiere DNA (Türkise Elektroschnecke), um Eier herzustellen und die Objektscanner-Erkennung freizuschalten.
+  Schematic.DNAResearch.Red.Name:
+    source: DNA Research (Red)
+    text: DNA-Forschung (Rote Elektroschnecke)
+  Schematic.DNAResearch.Red.Description:
+    source: Analyze Red Power Slug DNA to craft eggs and unlock Object Scanner detection.
+    text: Analysiere DNA (Rote Elektroschnecke), um Eier herzustellen und die Objektscanner-Erkennung freizuschalten.

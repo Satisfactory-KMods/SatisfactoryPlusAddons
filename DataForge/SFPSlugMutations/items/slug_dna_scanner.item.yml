@@ -1,0 +1,126 @@
+type: item
+items:
+  - id: Desc_SlugScanner_White
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.White.Name
+        source: White Power Slug
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.White.Description
+        source: Object Scanner signature for White Power Slug.
+      mStackSize: SS_ONE
+      mForm: RF_SOLID
+      mCanBeDiscarded: false
+      mCategory: /KLib/Assets/Categorys/Cat_KLib_NONE.Cat_KLib_NONE_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_WhiteSlug.Icon_WhiteSlug
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_WhiteSlug.Icon_WhiteSlug
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_White.SM_DNA_Slug_White
+      mClassToScanFor: /Game/FactoryGame/Resource/Environment/Crystal/BP_Crystal.BP_Crystal_C
+      mCustomScannableDetails: /SatisfactoryPlus/SubSystem/SlugScanner/BP_ScannableSlug_White.BP_ScannableSlug_White_C
+      mScannableType: RTWOT_WeakSignal
+      mShouldOverrideScannerDisplayText: true
+      mScannerDisplayText:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.White.ScanText
+        source: White Power Slug
+      mScannerLightColor:
+        R: 245
+        G: 245
+        B: 245
+        A: 255
+  - id: Desc_SlugScanner_Lime
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Lime.Name
+        source: Lime Power Slug
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Lime.Description
+        source: Object Scanner signature for Lime Power Slug.
+      mStackSize: SS_ONE
+      mForm: RF_SOLID
+      mCanBeDiscarded: false
+      mCategory: /KLib/Assets/Categorys/Cat_KLib_NONE.Cat_KLib_NONE_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Lime.Icon_Lime
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Lime.Icon_Lime
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Lime.SM_DNA_Slug_Lime
+      mClassToScanFor: /Game/FactoryGame/Resource/Environment/Crystal/BP_Crystal.BP_Crystal_C
+      mCustomScannableDetails: /SatisfactoryPlus/SubSystem/SlugScanner/BP_ScannableSlug_Lime.BP_ScannableSlug_Lime_C
+      mScannableType: RTWOT_WeakSignal
+      mShouldOverrideScannerDisplayText: true
+      mScannerDisplayText:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Lime.ScanText
+        source: Lime Power Slug
+      mScannerLightColor:
+        R: 136
+        G: 240
+        B: 67
+        A: 255
+  - id: Desc_SlugScanner_Turquoise
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Turquoise.Name
+        source: Turquoise Power Slug
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Turquoise.Description
+        source: Object Scanner signature for Turquoise Power Slug.
+      mStackSize: SS_ONE
+      mForm: RF_SOLID
+      mCanBeDiscarded: false
+      mCategory: /KLib/Assets/Categorys/Cat_KLib_NONE.Cat_KLib_NONE_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Turquise.Icon_Turquise
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Turquise.Icon_Turquise
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Turquoise.SM_DNA_Slug_Turquoise
+      mClassToScanFor: /Game/FactoryGame/Resource/Environment/Crystal/BP_Crystal.BP_Crystal_C
+      mCustomScannableDetails: /SatisfactoryPlus/SubSystem/SlugScanner/BP_ScannableSlug_Turquoise.BP_ScannableSlug_Turquoise_C
+      mScannableType: RTWOT_WeakSignal
+      mShouldOverrideScannerDisplayText: true
+      mScannerDisplayText:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Turquoise.ScanText
+        source: Turquoise Power Slug
+      mScannerLightColor:
+        R: 56
+        G: 226
+        B: 245
+        A: 255
+  - id: Desc_SlugScanner_Red
+    parent: /Script/FactoryGame.FGItemDescriptor
+    properties:
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Red.Name
+        source: Red Power Slug
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Red.Description
+        source: Object Scanner signature for Red Power Slug.
+      mStackSize: SS_ONE
+      mForm: RF_SOLID
+      mCanBeDiscarded: false
+      mCategory: /KLib/Assets/Categorys/Cat_KLib_NONE.Cat_KLib_NONE_C
+      mSmallIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Red.Icon_Red
+      mPersistentBigIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Red.Icon_Red
+      mConveyorMesh: /KModelLib/Assets/Buildings/SlugHatching/Desc/EggDNA/Mesh/SM_DNA_Slug_Red.SM_DNA_Slug_Red
+      mClassToScanFor: /Game/FactoryGame/Resource/Environment/Crystal/BP_Crystal.BP_Crystal_C
+      mCustomScannableDetails: /SatisfactoryPlus/SubSystem/SlugScanner/BP_ScannableSlug_Red.BP_ScannableSlug_Red_C
+      mScannableType: RTWOT_WeakSignal
+      mShouldOverrideScannerDisplayText: true
+      mScannerDisplayText:
+        ns: SatisfactoryPlus.SlugMutations
+        key: SlugScanner.Red.ScanText
+        source: Red Power Slug
+      mScannerLightColor:
+        R: 242
+        G: 61
+        B: 61
+        A: 255

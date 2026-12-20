@@ -9,7 +9,7 @@ recipes:
         source: White Slug Egg
       mIngredients:
         - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
-          Amount: 25
+          Amount: 10
         - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
           Amount: 5
       mProduct:
@@ -27,7 +27,7 @@ recipes:
         source: Lime Slug Egg
       mIngredients:
         - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
-          Amount: 25
+          Amount: 10
         - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
           Amount: 5
       mProduct:
@@ -45,7 +45,7 @@ recipes:
         source: Turquoise Slug Egg
       mIngredients:
         - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
-          Amount: 25
+          Amount: 10
         - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
           Amount: 5
       mProduct:
@@ -63,7 +63,7 @@ recipes:
         source: Red Slug Egg
       mIngredients:
         - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
-          Amount: 15
+          Amount: 10
         - ItemClass: /Game/FactoryGame/Resource/Parts/AlienProtein/Desc_AlienProtein.Desc_AlienProtein_C
           Amount: 5
       mProduct:

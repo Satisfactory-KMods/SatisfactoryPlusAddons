@@ -1,0 +1,154 @@
+type: schematic
+schematics:
+  - id: Schematic_Trees_Slugs_DNA_White
+    properties:
+      mType: EST_MAM
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.White.Name
+        source: DNA Research (White)
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.White.Description
+        source: Analyze White Power Slug DNA to craft eggs and unlock Object Scanner detection.
+      mTechTier: 0
+      mMenuPriority: 0
+      mTimeToComplete: 3.0
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_WhiteSlug.Icon_WhiteSlug
+      mSmallSchematicIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_WhiteSlug.Icon_WhiteSlug
+      mCost:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+          Amount: 2
+      mHiddenUntilDependenciesMet: true
+      mSchematicDependencies:
+        - class: /Game/FactoryGame/AvailabilityDependencies/BP_ItemPickedUpDependency.BP_ItemPickedUpDependency_C
+          properties:
+            mItems:
+              /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White: 1
+            mRequireAllItemsToBePickedUp: true
+      mUnlocks:
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+          properties:
+            mRecipes:
+              - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_White
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockScannableObject.BP_UnlockScannableObject_C
+          properties:
+            mScannableObjects:
+              - ItemDescriptor: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_SlugScanner_White
+                ActorsAllowedToScan:
+                  - /Script/FactoryGame.FGObjectScanner
+  - id: Schematic_Trees_Slugs_DNA_Lime
+    properties:
+      mType: EST_MAM
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Lime.Name
+        source: DNA Research (Lime)
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Lime.Description
+        source: Analyze Lime Power Slug DNA to craft eggs and unlock Object Scanner detection.
+      mTechTier: 0
+      mMenuPriority: 0
+      mTimeToComplete: 3.0
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Lime.Icon_Lime
+      mSmallSchematicIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Lime.Icon_Lime
+      mCost:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+          Amount: 2
+      mHiddenUntilDependenciesMet: true
+      mSchematicDependencies:
+        - class: /Game/FactoryGame/AvailabilityDependencies/BP_ItemPickedUpDependency.BP_ItemPickedUpDependency_C
+          properties:
+            mItems:
+              /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime: 1
+            mRequireAllItemsToBePickedUp: true
+      mUnlocks:
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+          properties:
+            mRecipes:
+              - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Lime
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockScannableObject.BP_UnlockScannableObject_C
+          properties:
+            mScannableObjects:
+              - ItemDescriptor: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_SlugScanner_Lime
+                ActorsAllowedToScan:
+                  - /Script/FactoryGame.FGObjectScanner
+  - id: Schematic_Trees_Slugs_DNA_Turquoise
+    properties:
+      mType: EST_MAM
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Turquoise.Name
+        source: DNA Research (Turquoise)
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Turquoise.Description
+        source: Analyze Turquoise Power Slug DNA to craft eggs and unlock Object Scanner detection.
+      mTechTier: 0
+      mMenuPriority: 0
+      mTimeToComplete: 3.0
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Turquise.Icon_Turquise
+      mSmallSchematicIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Turquise.Icon_Turquise
+      mCost:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
+          Amount: 2
+      mHiddenUntilDependenciesMet: true
+      mSchematicDependencies:
+        - class: /Game/FactoryGame/AvailabilityDependencies/BP_ItemPickedUpDependency.BP_ItemPickedUpDependency_C
+          properties:
+            mItems:
+              /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise: 1
+            mRequireAllItemsToBePickedUp: true
+      mUnlocks:
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+          properties:
+            mRecipes:
+              - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Turquoise
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockScannableObject.BP_UnlockScannableObject_C
+          properties:
+            mScannableObjects:
+              - ItemDescriptor: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_SlugScanner_Turquoise
+                ActorsAllowedToScan:
+                  - /Script/FactoryGame.FGObjectScanner
+  - id: Schematic_Trees_Slugs_DNA_Red
+    properties:
+      mType: EST_MAM
+      mDisplayName:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Red.Name
+        source: DNA Research (Red)
+      mDescription:
+        ns: SatisfactoryPlus.SlugMutations
+        key: Schematic.DNAResearch.Red.Description
+        source: Analyze Red Power Slug DNA to craft eggs and unlock Object Scanner detection.
+      mTechTier: 0
+      mMenuPriority: 0
+      mTimeToComplete: 3.0
+      mSchematicIcon:
+        ResourceObject: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Red.Icon_Red
+      mSmallSchematicIcon: /KLib/Assets/Buildings/SlugHatching/Desc/Slugs/UI/Icon_Red.Icon_Red
+      mCost:
+        - ItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
+          Amount: 2
+      mHiddenUntilDependenciesMet: true
+      mSchematicDependencies:
+        - class: /Game/FactoryGame/AvailabilityDependencies/BP_ItemPickedUpDependency.BP_ItemPickedUpDependency_C
+          properties:
+            mItems:
+              /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red: 1
+            mRequireAllItemsToBePickedUp: true
+      mUnlocks:
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockRecipe.BP_UnlockRecipe_C
+          properties:
+            mRecipes:
+              - /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Recipe_DNAToEgg_Red
+        - class: /Game/FactoryGame/Unlocks/BP_UnlockScannableObject.BP_UnlockScannableObject_C
+          properties:
+            mScannableObjects:
+              - ItemDescriptor: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_SlugScanner_Red
+                ActorsAllowedToScan:
+                  - /Script/FactoryGame.FGObjectScanner

@@ -1,0 +1,30 @@
+type: research
+research:
+  - class: /SatisfactoryPlus/Content/SchematicManager/MAM/NewTrees/ResearchTree_PowerSlugs.ResearchTree_PowerSlugs_C
+    register: false
+    autoPath: true
+    addNodes:
+      - schematic: Schematic_Trees_Slugs_DNA_White
+        coordinate:
+          X: 0
+          Y: 0
+        parents: []
+        unhiddenBy: []
+      - schematic: Schematic_Trees_Slugs_DNA_Lime
+        coordinate:
+          X: 1
+          Y: 0
+        parents: []
+        unhiddenBy: []
+      - schematic: Schematic_Trees_Slugs_DNA_Turquoise
+        coordinate:
+          X: 5
+          Y: 0
+        parents: []
+        unhiddenBy: []
+      - schematic: Schematic_Trees_Slugs_DNA_Red
+        coordinate:
+          X: 6
+          Y: 0
+        parents: []
+        unhiddenBy: []
