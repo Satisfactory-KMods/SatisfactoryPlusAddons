@@ -1,0 +1,14 @@
+# Card #361: moves the delivery into its themed tree once the theme import has created the category.
+# Until then this document is skipped and the placement in icarus.dataasset.yml applies.
+type: cdo
+conditions:
+  hasClass:
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Quanten.BP_DeliveryTheme_Quanten_C
+patches:
+  - target: /KDataForge/GenAssets/SFPAddonIcarus.Gen_SFPAddonIcarus_Delivery_Icarus
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Quanten.BP_DeliveryTheme_Quanten_C
+      mCoordinate:
+        X: -4
+        Y: -1
+      mParentTask: EKAPIDeliveryTaskParent::BelowLeft

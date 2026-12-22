@@ -1,0 +1,14 @@
+# Card #361: moves the delivery into its themed tree once the theme import has created the category.
+# Until then this document is skipped and the placement in solar_tower.dataasset.yml applies.
+type: cdo
+conditions:
+  hasClass:
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
+patches:
+  - target: /KDataForge/GenAssets/SFPAddonSolarTower.Gen_SFPAddonSolarTower_Delivery_SolarTower
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
+      mCoordinate:
+        X: 5
+        Y: 3
+      mParentTask: EKAPIDeliveryTaskParent::Left

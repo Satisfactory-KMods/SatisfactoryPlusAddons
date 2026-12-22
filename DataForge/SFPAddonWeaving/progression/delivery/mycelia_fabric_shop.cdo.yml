@@ -1,0 +1,44 @@
+# Card #360 (weaving_custom_v4): guard-free move of Delivery_MyceliaFabric into AlternateShop.
+# Supersedes historical weaving_dependency_v3/patches/02b_stage2_weaving_shop_move.patch.
+# Do NOT deploy into live DataForge until the coordinated #360 Shop activation enables the 80 saved
+# DT_AltShop_* tasks and builds/ships KAPI + KPCL (with KPCLDeliveryTaskCompletedDependency).
+# KDF hasClass cannot detect task-level bIsDisabled; leaving bIsDisabled untouched (enabled) ensures
+# a disabled shop never swallows the offer.
+# Sort order in CDOChanges (same pack SFPAddonWeaving):
+#   progression/delivery/mycelia_fabric_shop.cdo.yml < progression/delivery/mycelia_fabric_theme.cdo.yml
+# Idempotency: where mCategory == BP_DeliveryTier05_C blocks re-application and prevents
+# mycelia_fabric_theme.cdo.yml (#361) from overriding the AlternateShop placement.
+type: cdo
+conditions:
+  hasClass:
+    - /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
+patches:
+  - matchName: /KDataForge/GenAssets/SFPAddonWeaving.Gen_SFPAddonWeaving_Delivery_MyceliaFabric
+    ofClass: /Script/KAPI.KAPIDeliveryTask
+    where:
+      - path: mCategory
+        equals: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTier05.BP_DeliveryTier05_C
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
+      mCoordinate:
+        X: 11
+        Y: 6
+      mParentTask: 0
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
+          Amount: 2
+        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+          Amount: 1
+        - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Mycelia.Desc_Mycelia_C
+          Amount: 300
+        - ItemClass: /Game/FactoryGame/Resource/Parts/GenericBiomass/Desc_Fabric.Desc_Fabric_C
+          Amount: 150
+      mTaskDependencies:
+        $op: append
+        value:
+          - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+            properties:
+              bRequireAllTasksCompleted: true
+              mTasks:
+                - /SatisfactoryPlus/Content/Delivery/T05_OilRefinery/DT_T05_050.DT_T05_050

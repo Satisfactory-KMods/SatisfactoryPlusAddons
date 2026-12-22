@@ -1,0 +1,21 @@
+# Card #361: moves the delivery into its themed tree once the theme import has created the category.
+# Until then this document is skipped and the placement in workshop.dataasset.yml applies.
+type: cdo
+conditions:
+  hasClass:
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
+patches:
+  - target: /KDataForge/GenAssets/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Delivery_ContactStamping
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
+      mCoordinate:
+        X: 2
+        Y: -1
+      mParentTask: EKAPIDeliveryTaskParent::BelowLeft
+  - target: /KDataForge/GenAssets/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Delivery_MagneticDrive
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
+      mCoordinate:
+        X: 1
+        Y: -2
+      mParentTask: EKAPIDeliveryTaskParent::BelowRight

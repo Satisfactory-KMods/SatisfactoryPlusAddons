@@ -1,4 +1,7 @@
 type: research
+# Card #360: the three packs are sold in the AlternateShop. Kept, never applied.
+conditions:
+  config: "false"
 research:
 - class: /SatisfactoryPlus/Content/SchematicManager/MAM/NewTrees/ResearchTree_AlternateRecipes.ResearchTree_AlternateRecipes_C
   register: false

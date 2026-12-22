@@ -1,0 +1,187 @@
+type: dataasset
+assets:
+  - id: Delivery_AltShop_FermentationFuels
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
+      mCoordinate:
+        X: 8
+        Y: 6
+      mParentTask: 0
+      bRequireAllParents: true
+      mRequiredParentCompletions: 1
+      bIsEndless: false
+      bIsDisabled: false
+      bAutoCompleteWhenOwned: true
+      mName:
+        ns: SFPAddonIndustrialFermentation
+        key: Schematic.Fuels.Name
+        source: "Fermentation: Resources and Fuels"
+      mDescription:
+        ns: SFPAddonIndustrialFermentation
+        key: Delivery.Fuels.Description
+        source: "AlternateShop pack unlocking 6 Fermentation fuel and resource alternate recipes."
+      mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
+      mVisibilitySchematics:
+        - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
+          Amount: 2
+        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+          Amount: 1
+        - ItemClass: /KLib/Assets/Parts/SpentMash/Desc_SpentMash.Desc_SpentMash_C
+          Amount: 20
+        - ItemClass: /Game/FactoryGame/Resource/Parts/BioFuel/Desc_Biofuel.Desc_Biofuel_C
+          Amount: 50
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
+        properties:
+          mRequiredCompletion: 1
+          mSchematics:
+            - Schematic_FermentationFuels
+  - id: Delivery_AltShop_FermentationCultures
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
+      mCoordinate:
+        X: 9
+        Y: 6
+      mParentTask: 0
+      bRequireAllParents: true
+      mRequiredParentCompletions: 1
+      bIsEndless: false
+      bIsDisabled: false
+      bAutoCompleteWhenOwned: true
+      mName:
+        ns: SFPAddonIndustrialFermentation
+        key: Schematic.Cultures.Name
+        source: "Fermentation: Food and Cultures"
+      mDescription:
+        ns: SFPAddonIndustrialFermentation
+        key: Delivery.Cultures.Description
+        source: "AlternateShop pack unlocking 5 Fermentation culture and food alternate recipes."
+      mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
+      mVisibilitySchematics:
+        - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
+          Amount: 2
+        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+          Amount: 1
+        - ItemClass: /KLib/Assets/Parts/SpentMash/Desc_SpentMash.Desc_SpentMash_C
+          Amount: 20
+        - ItemClass: /FicsitFarming/Resources/Crops/Corn/Desc_FF_Crop_Corn.Desc_FF_Crop_Corn_C
+          Amount: 50
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
+        properties:
+          mRequiredCompletion: 1
+          mSchematics:
+            - Schematic_FermentationCultures
+  - id: Delivery_AltShop_FermentationIndustry
+    class: /Script/KAPI.KAPIDeliveryTask
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
+      mCoordinate:
+        X: 10
+        Y: 6
+      mParentTask: 0
+      bRequireAllParents: true
+      mRequiredParentCompletions: 1
+      bIsEndless: false
+      bIsDisabled: false
+      bAutoCompleteWhenOwned: true
+      mName:
+        ns: SFPAddonIndustrialFermentation
+        key: Schematic.Industry.Name
+        source: "Fermentation: Industry"
+      mDescription:
+        ns: SFPAddonIndustrialFermentation
+        key: Delivery.Industry.Description
+        source: "AlternateShop pack unlocking 6 Fermentation industrial alternate recipes."
+      mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
+      mVisibilitySchematics:
+        - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      mCosts:
+        - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
+          Amount: 2
+        - ItemClass: /KLib/Assets/Parts/Coupon/Desc_KModsCoupon.Desc_KModsCoupon_C
+          Amount: 1
+        - ItemClass: /KLib/Assets/Parts/SpentMash/Desc_SpentMash.Desc_SpentMash_C
+          Amount: 30
+        - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_BrassPlates.Desc_BrassPlates_C
+          Amount: 50
+    dependencies:
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_0.Schematic_SF+_T5_0_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_FermentationProcessing
+      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
+        properties:
+          mRequireAllSchematicsToBePurchased: true
+          mSchematics:
+            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+    rewards:
+      - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
+        properties:
+          mRequiredCompletion: 1
+          mSchematics:
+            - Schematic_FermentationIndustry

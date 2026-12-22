@@ -1,0 +1,20 @@
+# Card #361: moves the delivery into its themed tree once the theme import has created the category.
+# Until then this document is skipped and the placement in mycelia_fabric.dataasset.yml applies.
+# The `where` filter patches the task only while it still sits in its tier category, so a shop placement
+# (#360) is never overridden. A `target` entry would ignore the filter.
+type: cdo
+conditions:
+  hasClass:
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Oel.BP_DeliveryTheme_Oel_C
+patches:
+  - matchName: /KDataForge/GenAssets/SFPAddonWeaving.Gen_SFPAddonWeaving_Delivery_MyceliaFabric
+    ofClass: /Script/KAPI.KAPIDeliveryTask
+    where:
+      - path: mCategory
+        equals: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTier05.BP_DeliveryTier05_C
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Oel.BP_DeliveryTheme_Oel_C
+      mCoordinate:
+        X: -3
+        Y: 2
+      mParentTask: EKAPIDeliveryTaskParent::AboveLeft

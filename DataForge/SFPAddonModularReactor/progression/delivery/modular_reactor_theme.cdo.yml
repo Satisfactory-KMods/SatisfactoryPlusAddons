@@ -1,0 +1,14 @@
+# Card #361: moves the delivery into its themed tree once the theme import has created the category.
+# Until then this document is skipped and the placement in modular_reactor.dataasset.yml applies.
+type: cdo
+conditions:
+  hasClass:
+    - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Nuklear.BP_DeliveryTheme_Nuklear_C
+patches:
+  - target: /KDataForge/GenAssets/SFPAddonModularReactor.Gen_SFPAddonModularReactor_Delivery_ModularReactor
+    properties:
+      mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Nuklear.BP_DeliveryTheme_Nuklear_C
+      mCoordinate:
+        X: 0
+        Y: -5
+      mParentTask: EKAPIDeliveryTaskParent::BelowLeft

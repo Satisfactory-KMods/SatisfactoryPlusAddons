@@ -46,7 +46,7 @@ schematics:
   - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Recipe_Fermentation_F10
 - id: Schematic_FermentationFuels
   properties:
-    mType: EST_MAM
+    mType: EST_Custom
     mDisplayName:
       ns: SFPAddonIndustrialFermentation
       key: Schematic.Fuels.Name
@@ -66,7 +66,7 @@ schematics:
   - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Recipe_Fermentation_S5
 - id: Schematic_FermentationCultures
   properties:
-    mType: EST_MAM
+    mType: EST_Custom
     mDisplayName:
       ns: SFPAddonIndustrialFermentation
       key: Schematic.Cultures.Name
@@ -85,7 +85,7 @@ schematics:
   - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Recipe_Fermentation_F18
 - id: Schematic_FermentationIndustry
   properties:
-    mType: EST_MAM
+    mType: EST_Custom
     mDisplayName:
       ns: SFPAddonIndustrialFermentation
       key: Schematic.Industry.Name
