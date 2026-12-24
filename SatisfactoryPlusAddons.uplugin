@@ -27,6 +27,13 @@
       "Enabled": true
     }
   ],
+  "LocalizationTargets": [
+    {
+      "Name": "SatisfactoryPlusAddons",
+      "LoadingPolicy": "Always",
+      "ConfigGenerationPolicy": "Never"
+    }
+  ],
   "AcceptsAnyRemoteVersion": false,
   "GameVersion": ">=520140",
   "GameFeatures": false

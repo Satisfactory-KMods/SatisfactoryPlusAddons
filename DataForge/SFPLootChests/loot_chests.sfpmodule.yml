@@ -1,0 +1,13 @@
+type: sfpmodule
+category: World
+id: LootChests
+icon: /KLib/Assets/Pickups/Icon_LootChest.Icon_LootChest
+name:
+  ns: SatisfactoryPlus.Modules
+  key: LootChests.Name
+  source: Loot Chests
+description:
+  ns: SatisfactoryPlus.Modules
+  key: LootChests.Description
+  source: Find early materials and slug DNA in loot chests. Turn this off to hide loot chests and their scanner entry. Saved contents are kept.
+defaultEnabled: true

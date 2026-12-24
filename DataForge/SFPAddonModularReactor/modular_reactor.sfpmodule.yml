@@ -1,7 +1,7 @@
 type: sfpmodule
 category: Power
 id: ModularReactor
-icon: /RefinedPower/Buildables/Factory/ModularReactor/Foundation/UI/Icon_RP_MR_Foundation.Icon_RP_MR_Foundation
+icon: /SatisfactoryPlus/Content/UI/Icons/Building/IconDesc_RP_MR_Foundation_256.IconDesc_RP_MR_Foundation_256
 name:
   ns: SatisfactoryPlus.Modules
   key: ModularReactor.Name

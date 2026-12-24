@@ -1,0 +1,10 @@
+type: localization
+namespace: SFPAddonWeaving
+culture: de
+entries:
+  Recipe.MyceliaFabric.Name:
+    source: 'Alternate: Mycelia Fabric'
+    text: 'Alternativ: Stoff aus Myzel'
+  Schematic.MyceliaFabric.Name:
+    source: 'Alternate: Mycelia Fabric'
+    text: 'Alternativ: Stoff aus Myzel'

@@ -20,7 +20,7 @@ assets:
       mDescription:
         ns: SFPAddonIndustrialFermentation
         key: Delivery.Fuels.Description
-        source: "AlternateShop pack unlocking 6 Fermentation fuel and resource alternate recipes."
+        source: "Turns crops, leaves and algae into Bioethanol, Fuel, Natural Gas and even Carbon Powder."
       mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
       mVisibilitySchematics:
         - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
@@ -53,7 +53,7 @@ assets:
         properties:
           mRequireAllSchematicsToBePurchased: true
           mSchematics:
-            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
+            - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T1/Schematic_SF+_T1_2.Schematic_SF+_T1_2_C
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
         properties:
@@ -80,7 +80,7 @@ assets:
       mDescription:
         ns: SFPAddonIndustrialFermentation
         key: Delivery.Cultures.Description
-        source: "AlternateShop pack unlocking 5 Fermentation culture and food alternate recipes."
+        source: "Teaches the Fermenter to make Fabric, Alien Protein and canteen meals from farm goods."
       mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
       mVisibilitySchematics:
         - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
@@ -109,11 +109,6 @@ assets:
           mRequireAllSchematicsToBePurchased: true
           mSchematics:
             - /SatisfactoryPlus/Content/SchematicManager/Schematics/Milestones/T5/Schematic_SF+_T5_2.Schematic_SF+_T5_2_C
-      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
-        properties:
-          mRequireAllSchematicsToBePurchased: true
-          mSchematics:
-            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
         properties:
@@ -140,7 +135,7 @@ assets:
       mDescription:
         ns: SFPAddonIndustrialFermentation
         key: Delivery.Industry.Description
-        source: "AlternateShop pack unlocking 6 Fermentation industrial alternate recipes."
+        source: "Puts microbes and Bioethanol to work on acid, copper, Rubber, Coolant and Smokeless Powder."
       mIcon: /KLib/Assets/Parts/SpentMash/UI/IconDesc_SpentMash_256.IconDesc_SpentMash_256
       mVisibilitySchematics:
         - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_Fermentation
@@ -174,11 +169,6 @@ assets:
           mRequireAllSchematicsToBePurchased: true
           mSchematics:
             - /KDataForge/Gen/SFPAddonIndustrialFermentation.Gen_SFPAddonIndustrialFermentation_Schematic_FermentationProcessing
-      - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
-        properties:
-          mRequireAllSchematicsToBePurchased: true
-          mSchematics:
-            - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/AlternateRecipes/Schematic_AlternateRecipe_Tree_5_3.Schematic_AlternateRecipe_Tree_5_3_C
     rewards:
       - class: /KPrivateCodeLib/Rewards/BP_DeliverySchematicReward.BP_DeliverySchematicReward_C
         properties:

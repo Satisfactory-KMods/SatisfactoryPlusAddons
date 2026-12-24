@@ -17,7 +17,7 @@ assets:
       mName:
         ns: SatisfactoryPlus.Delivery
         key: Weaving.MyceliaFabric.Name
-        source: Mycelia Fabric Unlock
+        source: 'Alternate: Mycelia Fabric'
       mDescription:
         ns: SatisfactoryPlus.Delivery
         key: Weaving.MyceliaFabric.Description

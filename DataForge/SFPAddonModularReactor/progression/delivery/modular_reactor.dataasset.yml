@@ -21,7 +21,7 @@ assets:
         key: ModularReactor.Description
         source: Unlock a Modular Reactor through a Tier 8 Delivery. Build a ring with ten chambers, connect water
           and coolant, and arrange uranium waste storage before loading fuel rods.
-      mIcon: /RefinedPower/Buildables/Factory/ModularReactor/Foundation/UI/Icon_RP_MR_Foundation.Icon_RP_MR_Foundation
+      mIcon: /SatisfactoryPlus/Content/UI/Icons/Building/IconDesc_RP_MR_Foundation_256.IconDesc_RP_MR_Foundation_256
       mCosts:
         - ItemClass: /KLib/Assets/Parts/Production/Metal/Frames/TitaniumModularFrame/Desc_TitanModularFrame.Desc_TitanModularFrame_C
           Amount: 5

@@ -1,0 +1,55 @@
+type: localization
+namespace: SFPAddonIndustrialFermentation
+culture: de
+entries:
+  Recipe.b2.Name:
+    source: 'Alternate: Lebedev Rubber'
+    text: 'Alternativ: Lebedew-Gummi'
+  Recipe.b3.Name:
+    source: 'Alternate: Ethanol-Boosted Turbofuel'
+    text: 'Alternativ: Ethanol-Turbotreibstoff'
+  Recipe.b4.Name:
+    source: 'Alternate: Ethanol Coolant'
+    text: 'Alternativ: Ethanol-Kühlmittel'
+  Recipe.b5.Name:
+    source: 'Alternate: Nitrocellulose'
+    text: 'Alternativ: Nitrozellulose'
+  Recipe.f11.Name:
+    source: 'Alternate: Copper Bioleaching'
+    text: 'Alternativ: Kupfer-Biolaugung'
+  Recipe.f13.Name:
+    source: 'Alternate: Nitrogen-Fixing Culture'
+    text: 'Alternativ: Stickstoffbindende Kultur'
+  Recipe.f14.Name:
+    source: 'Alternate: Mycoprotein'
+    text: 'Alternativ: Mykoprotein'
+  Recipe.f15.Name:
+    source: 'Alternate: Biobutanol'
+    text: 'Alternativ: Biobutanol'
+  Recipe.f16.Name:
+    source: 'Alternate: Energy-Crop Biogas'
+    text: 'Alternativ: Biogas aus Energiepflanzen'
+  Recipe.f17.Name:
+    source: 'Alternate: Lacto-Fermented Vegetables'
+    text: 'Alternativ: Milchsauer vergorenes Gemüse'
+  Recipe.f18.Name:
+    source: 'Alternate: Fermented Berry Mash'
+    text: 'Alternativ: Beerenmaische'
+  Recipe.f2.Name:
+    source: 'Alternate: Wheat Bioethanol'
+    text: 'Alternativ: Weizen-Bioethanol'
+  Recipe.f3.Name:
+    source: 'Alternate: Cellulosic Bioethanol'
+    text: 'Alternativ: Zellulose-Bioethanol'
+  Recipe.f5.Name:
+    source: 'Alternate: Algae Fermentation'
+    text: 'Alternativ: Algenfermentation'
+  Recipe.f8.Name:
+    source: 'Alternate: Bacterial Sulfuric Acid'
+    text: 'Alternativ: Bakterielle Schwefelsäure'
+  Recipe.f9.Name:
+    source: 'Alternate: Bacterial Cellulose'
+    text: 'Alternativ: Bakterielle Zellulose'
+  Recipe.s5.Name:
+    source: 'Alternate: Biochar'
+    text: 'Alternativ: Pflanzenkohle'

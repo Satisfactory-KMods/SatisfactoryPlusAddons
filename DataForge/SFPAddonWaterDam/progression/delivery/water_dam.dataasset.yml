@@ -22,7 +22,7 @@ assets:
       source: Generates hydroelectric power at designated waterfall dam sites. The Resource Scanner can locate Water
         Dam Nodes after this unlock. Construction costs apply to each dam section and scale with the site width.
         Water extraction is available in Water and Power mode.
-    mIcon: /Game/FactoryGame/Resource/Parts/Cement/UI/IconDesc_Concrete_64.IconDesc_Concrete_64
+    mIcon: /SatisfactoryPlus/Content/UI/Icons/Building/IconDesc_RP_WaterDam_256.IconDesc_RP_WaterDam_256
     mCosts:
     - ItemClass: /Game/FactoryGame/Resource/Parts/Cement/Desc_Cement.Desc_Cement_C
       Amount: 150

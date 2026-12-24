@@ -1,0 +1,10 @@
+type: localization
+namespace: SatisfactoryPlus.Delivery
+culture: de
+entries:
+  Weaving.MyceliaFabric.Name:
+    source: 'Alternate: Mycelia Fabric'
+    text: 'Alternativ: Stoff aus Myzel'
+  Weaving.MyceliaFabric.Description:
+    source: 'Unlocks the Weaving Machine recipe Alternate: Mycelia Fabric. Mycelia and water, woven into fabric.'
+    text: 'Schaltet das Rezept „Alternativ: Stoff aus Myzel“ für die Webmaschine frei. Myzel und Wasser werden zu Stoff verwoben.'

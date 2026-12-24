@@ -1,0 +1,31 @@
+type: localization
+namespace: SFPAddonIndustrialFermentation
+culture: de
+entries:
+  Schematic.Fuels.Name:
+    source: 'Fermentation: Resources and Fuels'
+    text: 'Fermentation: Ressourcen und Treibstoffe'
+  Delivery.Fuels.Description:
+    source: Turns crops, leaves and algae into Bioethanol, Fuel, Natural Gas and even Carbon Powder.
+    text: Schaltet 6 alternative Fermentationsrezepte für Treibstoffe und Ressourcen frei.
+  Schematic.Cultures.Name:
+    source: 'Fermentation: Food and Cultures'
+    text: 'Fermentation: Lebensmittel und Kulturen'
+  Delivery.Cultures.Description:
+    source: Teaches the Fermenter to make Fabric, Alien Protein and canteen meals from farm goods.
+    text: Schaltet 5 alternative Fermentationsrezepte für Kulturen und Lebensmittel frei.
+  Schematic.Industry.Name:
+    source: 'Fermentation: Industry'
+    text: 'Fermentation: Industrie'
+  Delivery.Industry.Description:
+    source: Puts microbes and Bioethanol to work on acid, copper, Rubber, Coolant and Smokeless Powder.
+    text: Schaltet 6 alternative Fermentationsrezepte für die Industrie frei.
+  Schematic.Base.Name:
+    source: Industrial Fermentation
+    text: Industrielle Fermentation
+  Schematic.Processing.Name:
+    source: Fermentation Processing
+    text: Fermentationsverarbeitung
+  Schematic.Advanced.Name:
+    source: Advanced Fermentation
+    text: Fortgeschrittene Fermentation

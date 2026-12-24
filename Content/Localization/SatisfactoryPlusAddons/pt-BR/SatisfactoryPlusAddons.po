@@ -1,0 +1,1004 @@
+msgid ""
+msgstr "Language: pt-BR\nContent-Type: text/plain; charset=UTF-8\n"
+
+#. Key:	CobaltWorkshop.Description
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/cobalt_workshop.sfpmodule.yml:12
+#: DataForge/SFPAddonCobaltWorkshop/cobalt_workshop.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,CobaltWorkshop.Description"
+msgid "Stamp cobalt contacts for high-speed connectors and motors. Split production between both assembly lines as demand changes."
+msgstr ""
+
+#. Key:	CobaltWorkshop.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/cobalt_workshop.sfpmodule.yml:8
+#: DataForge/SFPAddonCobaltWorkshop/cobalt_workshop.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,CobaltWorkshop.Name"
+msgid "Cobalt Workshop"
+msgstr ""
+
+#. Key:	CobaltWorkshop.ContactStamping.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:17
+#: DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:17
+msgctxt "SatisfactoryPlus.Delivery,CobaltWorkshop.ContactStamping.Name"
+msgid "Contact Stamping"
+msgstr ""
+
+#. Key:	CobaltWorkshop.ContactStamping.Description
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:21
+#: DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:21
+msgctxt "SatisfactoryPlus.Delivery,CobaltWorkshop.ContactStamping.Description"
+msgid "Supply the workshop with cobalt plates, tinned wire and circuit boards. Unlocks Cobalt Angle Contacts and the Contact Connector recipe."
+msgstr ""
+
+#. Key:	CobaltWorkshop.MagneticDrive.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:57
+#: DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:57
+msgctxt "SatisfactoryPlus.Delivery,CobaltWorkshop.MagneticDrive.Name"
+msgid "Magnetic Drive Assembly"
+msgstr ""
+
+#. Key:	CobaltWorkshop.MagneticDrive.Description
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:61
+#: DataForge/SFPAddonCobaltWorkshop/progression/delivery/workshop.dataasset.yml:61
+msgctxt "SatisfactoryPlus.Delivery,CobaltWorkshop.MagneticDrive.Description"
+msgid "Deliver high-speed connectors and magnetic cores. Unlocks Cobalt Magnet Yokes and the Yoke Motor recipe."
+msgstr ""
+
+#. Key:	Schematic.ContactStamping.Description
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:13
+#: DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:13
+msgctxt "SFPAddonCobaltWorkshop,Schematic.ContactStamping.Description"
+msgid "Supply the workshop with cobalt plates, tinned wire and circuit boards. Unlocks Cobalt Angle Contacts and the Contact Connector recipe."
+msgstr ""
+
+#. Key:	Schematic.MagneticDrive.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:28
+#: DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:28
+msgctxt "SFPAddonCobaltWorkshop,Schematic.MagneticDrive.Name"
+msgid "Magnetic Drive Assembly"
+msgstr ""
+
+#. Key:	Schematic.MagneticDrive.Description
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:32
+#: DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:32
+msgctxt "SFPAddonCobaltWorkshop,Schematic.MagneticDrive.Description"
+msgid "Deliver high-speed connectors and magnetic cores. Unlocks Cobalt Magnet Yokes and the Yoke Motor recipe."
+msgstr ""
+
+#. Key:	Schematic.ContactStamping.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:9
+#: DataForge/SFPAddonCobaltWorkshop/progression/schematics/workshop.schematic.yml:9
+msgctxt "SFPAddonCobaltWorkshop,Schematic.ContactStamping.Name"
+msgid "Contact Stamping"
+msgstr ""
+
+#. Key:	Recipe.ContactConnector.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/recipes/production/contacts.recipe.yml:27
+#: DataForge/SFPAddonCobaltWorkshop/recipes/production/contacts.recipe.yml:27
+msgctxt "SFPAddonCobaltWorkshop,Recipe.ContactConnector.Name"
+msgid "Contact Connector"
+msgstr ""
+
+#. Key:	Recipe.CobaltAngleContacts.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/recipes/production/contacts.recipe.yml:9
+#: DataForge/SFPAddonCobaltWorkshop/recipes/production/contacts.recipe.yml:9
+msgctxt "SFPAddonCobaltWorkshop,Recipe.CobaltAngleContacts.Name"
+msgid "Cobalt Angle Contacts"
+msgstr ""
+
+#. Key:	Recipe.YokeMotor.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/recipes/production/drives.recipe.yml:27
+#: DataForge/SFPAddonCobaltWorkshop/recipes/production/drives.recipe.yml:27
+msgctxt "SFPAddonCobaltWorkshop,Recipe.YokeMotor.Name"
+msgid "Yoke Motor"
+msgstr ""
+
+#. Key:	Recipe.CobaltMagnetYoke.Name
+#. SourceLocation:	DataForge/SFPAddonCobaltWorkshop/recipes/production/drives.recipe.yml:9
+#: DataForge/SFPAddonCobaltWorkshop/recipes/production/drives.recipe.yml:9
+msgctxt "SFPAddonCobaltWorkshop,Recipe.CobaltMagnetYoke.Name"
+msgid "Cobalt Magnet Yoke"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_DeliveryFluids.Title
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:18
+#: DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_DeliveryFluids.Title"
+msgid "HUB Adapter"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_DeliveryFluids.Body
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:22
+#: DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_DeliveryFluids.Body"
+msgid "HUB Adapter installed. For milestones that require fluids, connect the adapter to your FaxIT network. Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_001
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:29
+#: DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:29
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_001"
+msgid "HUB Adapter installed. For milestones that require fluids, connect the adapter to your FaxIT network."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_002
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:36
+#: DataForge/SFPAddonDeliveryFluids/ada/custom/msg_sfp_first_build_delivery_fluids.dataasset.yml:36
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_DeliveryFluids.Subtitle_002"
+msgid "Supply the requested fluid through a Fluid Scanner. A bucket will not be necessary."
+msgstr ""
+
+#. Key:	DeliveryFluids.Description
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/delivery_fluids.sfpmodule.yml:12
+#: DataForge/SFPAddonDeliveryFluids/delivery_fluids.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,DeliveryFluids.Description"
+msgid "Repeatable contracts from Tier 6 can request 1,000–10,000 m³ of fluid. Some Tier 9 and 10 contracts also require fluids. At the HUB, Leading-edge Production needs 250 m³ of Sulfuric Acid and Stellar Genesis needs 500 m³ of Nitric Acid. Both milestones appear before you unlock the FaxIT HUB Adapter and fluid transport. You need both to deliver the acids. Unfinished milestones in existing saves may also require the new fluids."
+msgstr ""
+
+#. Key:	DeliveryFluids.Name
+#. SourceLocation:	DataForge/SFPAddonDeliveryFluids/delivery_fluids.sfpmodule.yml:8
+#: DataForge/SFPAddonDeliveryFluids/delivery_fluids.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,DeliveryFluids.Name"
+msgid "Delivery Fluids"
+msgstr ""
+
+#. Key:	ADA_SFP_MAM_FaxitDimensionalAssembler.Body
+#. SourceLocation:	DataForge/SFPAddonDimensionalAssembler/ada/custom/ada_sfp_mam_faxit_dimensional_assembler.dataasset.yml:13
+#: DataForge/SFPAddonDimensionalAssembler/ada/custom/ada_sfp_mam_faxit_dimensional_assembler.dataasset.yml:13
+msgctxt "SFP_ADA,ADA_SFP_MAM_FaxitDimensionalAssembler.Body"
+msgid "Dimensional Assembler online. It runs eligible recipes at twice the usual speed. Biochemical Sculptors require this machine and take 90 seconds each at standard clock. Ingredients come from a connected FaxIT Nexus, and products return there. No belts. No pipes. It occupies five network slots and draws 200 megawatts. The dimension it works in is, I am told, perfectly tidy. I have not been invited to verify."
+msgstr ""
+
+#. Key:	ADA_SFP_MAM_FaxitDimensionalAssembler.Title
+#. SourceLocation:	DataForge/SFPAddonDimensionalAssembler/ada/custom/ada_sfp_mam_faxit_dimensional_assembler.dataasset.yml:9
+#: DataForge/SFPAddonDimensionalAssembler/ada/custom/ada_sfp_mam_faxit_dimensional_assembler.dataasset.yml:9
+msgctxt "SFP_ADA,ADA_SFP_MAM_FaxitDimensionalAssembler.Title"
+msgid "Dimensional Assembler"
+msgstr ""
+
+#. Key:	DimensionalAssembler.Description
+#. SourceLocation:	DataForge/SFPAddonDimensionalAssembler/dimensional_assembler.sfpmodule.yml:12
+#: DataForge/SFPAddonDimensionalAssembler/dimensional_assembler.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,DimensionalAssembler.Description"
+msgid "Research the Dimensional Assembler in FaxIT after Fluid Transport and Tier 9 Quantum Encoding. It draws 200 MW and uses five Nexus slots to craft eligible recipes at twice the usual speed without belts or pipes. If one Dimensional Assembler cannot produce, all Dimensional Assemblers on that network pause until every machine is ready. Only the Dimensional Assembler can make Biochemical Sculptors. Each takes eight ingredients and 90 seconds at 100% clock."
+msgstr ""
+
+#. Key:	DimensionalAssembler.Name
+#. SourceLocation:	DataForge/SFPAddonDimensionalAssembler/dimensional_assembler.sfpmodule.yml:8
+#: DataForge/SFPAddonDimensionalAssembler/dimensional_assembler.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,DimensionalAssembler.Name"
+msgid "Dimensional Assembler"
+msgstr ""
+
+#. Key:	DimensionalAssembler.SchematicName
+#. SourceLocation:	DataForge/SFPAddonDimensionalAssembler/progression/schematics/dimensional_assembler.schematic.yml:9
+#: DataForge/SFPAddonDimensionalAssembler/progression/schematics/dimensional_assembler.schematic.yml:9
+msgctxt "SatisfactoryPlus.Modules,DimensionalAssembler.SchematicName"
+msgid "Dimensional Assembly"
+msgstr ""
+
+#. Key:	Icarus.Description
+#. SourceLocation:	DataForge/SFPAddonIcarus/icarus.sfpmodule.yml:12
+#: DataForge/SFPAddonIcarus/icarus.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,Icarus.Description"
+msgid "Unlock the Icarus receiver, supply launcher and four repair kits through a Tier 9 Delivery. Keep all four reserves supplied, even at night. The receiver converts water into hot steam during daylight."
+msgstr ""
+
+#. Key:	Icarus.Name
+#. SourceLocation:	DataForge/SFPAddonIcarus/icarus.sfpmodule.yml:8
+#: DataForge/SFPAddonIcarus/icarus.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,Icarus.Name"
+msgid "Icarus"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_IndustrialFermentation.Title
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:18
+#: DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_IndustrialFermentation.Title"
+msgid "Fermenter"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_IndustrialFermentation.Body
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:22
+#: DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_IndustrialFermentation.Body"
+msgid "Your Fermenter is ready. Turning corn into Bioethanol also produces Spent Mash. Keep the solid output clear. The microorganisms have agreed to work for food. They have not agreed to clean up."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_001
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:30
+#: DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:30
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_001"
+msgid "Your Fermenter is ready. Turning corn into Bioethanol also produces Spent Mash."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_002
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:36
+#: DataForge/SFPAddonIndustrialFermentation/ada/custom/msg_sfp_first_build_industrial_fermentation.dataasset.yml:36
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_IndustrialFermentation.Subtitle_002"
+msgid "Keep the solid output clear. The microorganisms have agreed to work for food. They have not agreed to clean up."
+msgstr ""
+
+#. Key:	IndustrialFermentation.Description
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/industrial_fermentation.sfpmodule.yml:12
+#: DataForge/SFPAddonIndustrialFermentation/industrial_fermentation.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,IndustrialFermentation.Description"
+msgid "Ferment crops into Bioethanol and Spent Mash for fuel, chemicals, compost and feed."
+msgstr ""
+
+#. Key:	IndustrialFermentation.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/industrial_fermentation.sfpmodule.yml:8
+#: DataForge/SFPAddonIndustrialFermentation/industrial_fermentation.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,IndustrialFermentation.Name"
+msgid "Industrial Fermentation"
+msgstr ""
+
+#. Key:	Bioethanol.Description
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/items/bioethanol.item.yml:13
+#: DataForge/SFPAddonIndustrialFermentation/items/bioethanol.item.yml:13
+msgctxt "SFPAddonIndustrialFermentation,Bioethanol.Description"
+msgid "A crop-derived chemical feedstock that can also be burned as a weak fuel."
+msgstr ""
+
+#. Key:	Bioethanol.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/items/bioethanol.item.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/items/bioethanol.item.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Bioethanol.Name"
+msgid "Bioethanol"
+msgstr ""
+
+#. Key:	Schematic.Industry.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:134
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:134
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Industry.Name"
+msgid "Fermentation: Industry"
+msgstr ""
+
+#. Key:	Delivery.Industry.Description
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:138
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:138
+msgctxt "SFPAddonIndustrialFermentation,Delivery.Industry.Description"
+msgid "Puts microbes and Bioethanol to work on acid, copper, Rubber, Coolant and Smokeless Powder."
+msgstr ""
+
+#. Key:	Schematic.Fuels.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:19
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:19
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Fuels.Name"
+msgid "Fermentation: Resources and Fuels"
+msgstr ""
+
+#. Key:	Delivery.Fuels.Description
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:23
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:23
+msgctxt "SFPAddonIndustrialFermentation,Delivery.Fuels.Description"
+msgid "Turns crops, leaves and algae into Bioethanol, Fuel, Natural Gas and even Carbon Powder."
+msgstr ""
+
+#. Key:	Schematic.Cultures.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:79
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:79
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Cultures.Name"
+msgid "Fermentation: Food and Cultures"
+msgstr ""
+
+#. Key:	Delivery.Cultures.Description
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:83
+#: DataForge/SFPAddonIndustrialFermentation/progression/delivery/alternate_shop_packs.dataasset.yml:83
+msgctxt "SFPAddonIndustrialFermentation,Delivery.Cultures.Description"
+msgid "Teaches the Fermenter to make Fabric, Alien Protein and canteen meals from farm goods."
+msgstr ""
+
+#. Key:	Schematic.Processing.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:41
+#: DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:41
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Processing.Name"
+msgid "Fermentation Processing"
+msgstr ""
+
+#. Key:	Schematic.Advanced.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:62
+#: DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:62
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Advanced.Name"
+msgid "Advanced Fermentation"
+msgstr ""
+
+#. Key:	Schematic.Base.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/progression/schematics/fermentation.schematic.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Schematic.Base.Name"
+msgid "Industrial Fermentation"
+msgstr ""
+
+#. Key:	Recipe.f5.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_algae_fermentation.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_algae_fermentation.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f5.Name"
+msgid "Alternate: Algae Fermentation"
+msgstr ""
+
+#. Key:	Recipe.f9.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_bacterial_cellulose.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_bacterial_cellulose.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f9.Name"
+msgid "Alternate: Bacterial Cellulose"
+msgstr ""
+
+#. Key:	Recipe.f8.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_bacterial_sulfuric_acid.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_bacterial_sulfuric_acid.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f8.Name"
+msgid "Alternate: Bacterial Sulfuric Acid"
+msgstr ""
+
+#. Key:	Recipe.f15.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_biobutanol.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_biobutanol.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f15.Name"
+msgid "Alternate: Biobutanol"
+msgstr ""
+
+#. Key:	Recipe.s5.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_biochar.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_biochar.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.s5.Name"
+msgid "Alternate: Biochar"
+msgstr ""
+
+#. Key:	Recipe.f3.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_cellulosic_bioethanol.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_cellulosic_bioethanol.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f3.Name"
+msgid "Alternate: Cellulosic Bioethanol"
+msgstr ""
+
+#. Key:	Recipe.f11.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_copper_bioleaching.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_copper_bioleaching.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f11.Name"
+msgid "Alternate: Copper Bioleaching"
+msgstr ""
+
+#. Key:	Recipe.f16.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_energy_crop_biogas.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_energy_crop_biogas.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f16.Name"
+msgid "Alternate: Energy-Crop Biogas"
+msgstr ""
+
+#. Key:	Recipe.b3.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_ethanol_boosted_turbofuel.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_ethanol_boosted_turbofuel.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.b3.Name"
+msgid "Alternate: Ethanol-Boosted Turbofuel"
+msgstr ""
+
+#. Key:	Recipe.b4.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_ethanol_coolant.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_ethanol_coolant.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.b4.Name"
+msgid "Alternate: Ethanol Coolant"
+msgstr ""
+
+#. Key:	Recipe.f18.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_fermented_berry_mash.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_fermented_berry_mash.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f18.Name"
+msgid "Alternate: Fermented Berry Mash"
+msgstr ""
+
+#. Key:	Recipe.f17.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_lacto_fermented_vegetables.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_lacto_fermented_vegetables.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f17.Name"
+msgid "Alternate: Lacto-Fermented Vegetables"
+msgstr ""
+
+#. Key:	Recipe.b2.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_lebedev_rubber.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_lebedev_rubber.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.b2.Name"
+msgid "Alternate: Lebedev Rubber"
+msgstr ""
+
+#. Key:	Recipe.f14.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_mycoprotein.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_mycoprotein.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f14.Name"
+msgid "Alternate: Mycoprotein"
+msgstr ""
+
+#. Key:	Recipe.b5.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_nitrocellulose.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_nitrocellulose.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.b5.Name"
+msgid "Alternate: Nitrocellulose"
+msgstr ""
+
+#. Key:	Recipe.f13.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_nitrogen_fixing_culture.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_nitrogen_fixing_culture.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f13.Name"
+msgid "Alternate: Nitrogen-Fixing Culture"
+msgstr ""
+
+#. Key:	Recipe.f2.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_wheat_bioethanol.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/alternate_wheat_bioethanol.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f2.Name"
+msgid "Alternate: Wheat Bioethanol"
+msgstr ""
+
+#. Key:	Recipe.b1.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/bio_ethylene.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/bio_ethylene.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.b1.Name"
+msgid "Bio-Ethylene"
+msgstr ""
+
+#. Key:	Recipe.f1.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/bioethanol.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/bioethanol.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f1.Name"
+msgid "Bioethanol"
+msgstr ""
+
+#. Key:	Recipe.f4.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/biogas.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/biogas.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f4.Name"
+msgid "Biogas"
+msgstr ""
+
+#. Key:	Recipe.f10.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/biohydrogen.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/biohydrogen.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f10.Name"
+msgid "Biohydrogen"
+msgstr ""
+
+#. Key:	Recipe.s1.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/compost_spent_mash.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/compost_spent_mash.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.s1.Name"
+msgid "Compost: Spent Mash"
+msgstr ""
+
+#. Key:	Recipe.s2.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/mash_feed.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/mash_feed.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.s2.Name"
+msgid "Mash Feed"
+msgstr ""
+
+#. Key:	Recipe.f12.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/silage.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/silage.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f12.Name"
+msgid "Grain Meal"
+msgstr ""
+
+#. Key:	Recipe.f7.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/single_cell_protein.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/single_cell_protein.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f7.Name"
+msgid "Single-Cell Protein"
+msgstr ""
+
+#. Key:	Recipe.f6.Name
+#. SourceLocation:	DataForge/SFPAddonIndustrialFermentation/recipes/production/submerged_mycelia.recipe.yml:9
+#: DataForge/SFPAddonIndustrialFermentation/recipes/production/submerged_mycelia.recipe.yml:9
+msgctxt "SFPAddonIndustrialFermentation,Recipe.f6.Name"
+msgid "Submerged Mycelia"
+msgstr ""
+
+#. Key:	ModularReactor.Description
+#. SourceLocation:	DataForge/SFPAddonModularReactor/modular_reactor.sfpmodule.yml:12
+#: DataForge/SFPAddonModularReactor/modular_reactor.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,ModularReactor.Description"
+msgid "Unlock a Modular Reactor through a Tier 8 Delivery. Build a ring with ten chambers, connect water and coolant, and arrange uranium waste storage before loading fuel rods."
+msgstr ""
+
+#. Key:	ModularReactor.Name
+#. SourceLocation:	DataForge/SFPAddonModularReactor/modular_reactor.sfpmodule.yml:8
+#: DataForge/SFPAddonModularReactor/modular_reactor.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,ModularReactor.Name"
+msgid "Modular Reactor"
+msgstr ""
+
+#. Key:	SolarTower.Name
+#. SourceLocation:	DataForge/SFPAddonSolarTower/progression/delivery/solar_tower.dataasset.yml:18
+#: DataForge/SFPAddonSolarTower/progression/delivery/solar_tower.dataasset.yml:18
+msgctxt "SatisfactoryPlus.Modules,SolarTower.Name"
+msgid "Solar Tower"
+msgstr ""
+
+#. Key:	SolarTower.Description
+#. SourceLocation:	DataForge/SFPAddonSolarTower/progression/delivery/solar_tower.dataasset.yml:22
+#: DataForge/SFPAddonSolarTower/progression/delivery/solar_tower.dataasset.yml:22
+msgctxt "SatisfactoryPlus.Modules,SolarTower.Description"
+msgid "Unlock a Solar Tower and mirrors through a Tier 6 Delivery. Aim mirrors at the tower to turn water into hot steam during daylight. Plan for backup power at night."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_WaterDam.Title
+#. SourceLocation:	DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:18
+#: DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_WaterDam.Title"
+msgid "Water Dam"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_WaterDam.Body
+#. SourceLocation:	DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:22
+#: DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_WaterDam.Body"
+msgid "Water Dam constructed. Select Water and Power mode if you also need to extract water. Gravity will continue to supply the downward motion at no additional cost."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_WaterDam.Subtitle_001
+#. SourceLocation:	DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:29
+#: DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:29
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_WaterDam.Subtitle_001"
+msgid "Water Dam constructed. Select Water and Power mode if you also need to extract water."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_WaterDam.Subtitle_002
+#. SourceLocation:	DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:35
+#: DataForge/SFPAddonWaterDam/ada/custom/msg_sfp_first_build_water_dam.dataasset.yml:35
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_WaterDam.Subtitle_002"
+msgid "Gravity will continue to supply the downward motion at no additional cost."
+msgstr ""
+
+#. Key:	WaterDam.Description
+#. SourceLocation:	DataForge/SFPAddonWaterDam/buildings/water_dam.cdo.yml:10
+#: DataForge/SFPAddonWaterDam/buildings/water_dam.cdo.yml:10
+msgctxt "SatisfactoryPlus.Delivery,WaterDam.Description"
+msgid "Generates hydroelectric power at designated waterfall dam sites. The Resource Scanner can locate Water Dam Nodes after this unlock. Construction costs apply to each dam section and scale with the site width. Water extraction is available in Water and Power mode."
+msgstr ""
+
+#. Key:	WaterDam.Name
+#. SourceLocation:	DataForge/SFPAddonWaterDam/progression/delivery/water_dam.dataasset.yml:18
+#: DataForge/SFPAddonWaterDam/progression/delivery/water_dam.dataasset.yml:18
+msgctxt "SatisfactoryPlus.Delivery,WaterDam.Name"
+msgid "Water Dam"
+msgstr ""
+
+#. Key:	WaterDam.Description
+#. SourceLocation:	DataForge/SFPAddonWaterDam/water_dam.sfpmodule.yml:12
+#: DataForge/SFPAddonWaterDam/water_dam.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,WaterDam.Description"
+msgid "Adds RefinedPower's Water Dam. A Tier 6 Delivery contract unlocks it, and the Resource Scanner then finds dam sites at waterfalls. A wider site costs more to build. If your save already owns the dam recipe, the contract completes for free. Turned off, the world has no dam sites and the contract is gone."
+msgstr ""
+
+#. Key:	WaterDam.Name
+#. SourceLocation:	DataForge/SFPAddonWaterDam/water_dam.sfpmodule.yml:8
+#: DataForge/SFPAddonWaterDam/water_dam.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,WaterDam.Name"
+msgid "Water Dam"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_Weaving.Title
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:18
+#: DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_Weaving.Title"
+msgid "Weaving Machine"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_Weaving.Body
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:22
+#: DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_Weaving.Body"
+msgid "Weaving Machine installed. Weaving cotton into Fabric also produces Leaves. Allow the Leaves to back up, and the machine will stop producing Fabric. The trees have had their revenge."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_Weaving.Subtitle_001
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:29
+#: DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:29
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_Weaving.Subtitle_001"
+msgid "Weaving Machine installed. Weaving cotton into Fabric also produces Leaves."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_Weaving.Subtitle_002
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:35
+#: DataForge/SFPAddonWeaving/ada/custom/msg_sfp_first_build_weaving.dataasset.yml:35
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_Weaving.Subtitle_002"
+msgid "Allow the Leaves to back up, and the machine will stop producing Fabric. The trees have had their revenge."
+msgstr ""
+
+#. Key:	MSG_SFP_Delivery_MyceliaFabric.Title
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:18
+#: DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_Delivery_MyceliaFabric.Title"
+msgid "Mycelia Fabric"
+msgstr ""
+
+#. Key:	MSG_SFP_Delivery_MyceliaFabric.Body
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:22
+#: DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_Delivery_MyceliaFabric.Body"
+msgid "The Mycelia Fabric recipe is now available. Supply the Weaving Machine with Mycelia and Water. This recipe produces Fabric without the Leaves."
+msgstr ""
+
+#. Key:	MSG_SFP_Delivery_MyceliaFabric.Subtitle_001
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:29
+#: DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:29
+msgctxt "SFP_ADA,MSG_SFP_Delivery_MyceliaFabric.Subtitle_001"
+msgid "The Mycelia Fabric recipe is now available."
+msgstr ""
+
+#. Key:	MSG_SFP_Delivery_MyceliaFabric.Subtitle_002
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:35
+#: DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:35
+msgctxt "SFP_ADA,MSG_SFP_Delivery_MyceliaFabric.Subtitle_002"
+msgid "Supply the Weaving Machine with Mycelia and Water."
+msgstr ""
+
+#. Key:	MSG_SFP_Delivery_MyceliaFabric.Subtitle_003
+#. SourceLocation:	DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:41
+#: DataForge/SFPAddonWeaving/ada/delivery/tier_05/msg_sfp_delivery_mycelia_fabric.dataasset.yml:41
+msgctxt "SFP_ADA,MSG_SFP_Delivery_MyceliaFabric.Subtitle_003"
+msgid "This recipe produces Fabric without the Leaves."
+msgstr ""
+
+#. Key:	Weaving.MyceliaFabric.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/progression/delivery/mycelia_fabric.dataasset.yml:20
+#: DataForge/SFPAddonWeaving/progression/delivery/mycelia_fabric.dataasset.yml:20
+msgctxt "SatisfactoryPlus.Delivery,Weaving.MyceliaFabric.Name"
+msgid "Alternate: Mycelia Fabric"
+msgstr ""
+
+#. Key:	Weaving.MyceliaFabric.Description
+#. SourceLocation:	DataForge/SFPAddonWeaving/progression/delivery/mycelia_fabric.dataasset.yml:24
+#: DataForge/SFPAddonWeaving/progression/delivery/mycelia_fabric.dataasset.yml:24
+msgctxt "SatisfactoryPlus.Delivery,Weaving.MyceliaFabric.Description"
+msgid "Unlocks the Weaving Machine recipe Alternate: Mycelia Fabric. Mycelia and water, woven into fabric."
+msgstr ""
+
+#. Key:	Schematic.MyceliaFabric.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/progression/schematics/weaving.schematic.yml:19
+#: DataForge/SFPAddonWeaving/progression/schematics/weaving.schematic.yml:19
+msgctxt "SFPAddonWeaving,Schematic.MyceliaFabric.Name"
+msgid "Alternate: Mycelia Fabric"
+msgstr ""
+
+#. Key:	Recipe.MyceliaFabric.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/recipes/production/alternate_mycelia_fabric.recipe.yml:9
+#: DataForge/SFPAddonWeaving/recipes/production/alternate_mycelia_fabric.recipe.yml:9
+msgctxt "SFPAddonWeaving,Recipe.MyceliaFabric.Name"
+msgid "Alternate: Mycelia Fabric"
+msgstr ""
+
+#. Key:	Recipe.CarbonMesh.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/recipes/production/carbon_mesh.recipe.yml:9
+#: DataForge/SFPAddonWeaving/recipes/production/carbon_mesh.recipe.yml:9
+msgctxt "SFPAddonWeaving,Recipe.CarbonMesh.Name"
+msgid "Carbon Mesh"
+msgstr ""
+
+#. Key:	Recipe.WovenFabric.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/recipes/production/woven_fabric.recipe.yml:9
+#: DataForge/SFPAddonWeaving/recipes/production/woven_fabric.recipe.yml:9
+msgctxt "SFPAddonWeaving,Recipe.WovenFabric.Name"
+msgid "Woven Fabric"
+msgstr ""
+
+#. Key:	Weaving.Description
+#. SourceLocation:	DataForge/SFPAddonWeaving/weaving.sfpmodule.yml:12
+#: DataForge/SFPAddonWeaving/weaving.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,Weaving.Description"
+msgid "Adds the Weaving Machine. Weave Cotton and Mycelia into Fabric and Leaves, or make Carbon Mesh using less Carbon Dust than the Assembler. A Tier 5 delivery unlocks Mycelia Fabric."
+msgstr ""
+
+#. Key:	Weaving.Name
+#. SourceLocation:	DataForge/SFPAddonWeaving/weaving.sfpmodule.yml:8
+#: DataForge/SFPAddonWeaving/weaving.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,Weaving.Name"
+msgid "Weaving"
+msgstr ""
+
+#. Key:	LootChests.Description
+#. SourceLocation:	DataForge/SFPLootChests/loot_chests.sfpmodule.yml:12
+#: DataForge/SFPLootChests/loot_chests.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,LootChests.Description"
+msgid "Find early materials and slug DNA in loot chests. Turn this off to hide loot chests and their scanner entry. Saved contents are kept."
+msgstr ""
+
+#. Key:	LootChests.Name
+#. SourceLocation:	DataForge/SFPLootChests/loot_chests.sfpmodule.yml:8
+#: DataForge/SFPLootChests/loot_chests.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,LootChests.Name"
+msgid "Loot Chests"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_SlugMutations.Title
+#. SourceLocation:	DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:18
+#: DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:18
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_SlugMutations.Title"
+msgid "Power Slug Variants"
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_SlugMutations.Body
+#. SourceLocation:	DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:22
+#: DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:22
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_SlugMutations.Body"
+msgid "Fluid Tank Module installed. Check the egg's fluid requirements before filling the tank. While collecting specimens, look for white, lime, turquoise and red Power Slugs. They also occur in the wild."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_SlugMutations.Subtitle_001
+#. SourceLocation:	DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:30
+#: DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:30
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_SlugMutations.Subtitle_001"
+msgid "Fluid Tank Module installed. Check the egg's fluid requirements before filling the tank."
+msgstr ""
+
+#. Key:	MSG_SFP_FirstBuild_SlugMutations.Subtitle_002
+#. SourceLocation:	DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:37
+#: DataForge/SFPSlugMutations/ada/custom/msg_sfp_first_build_slug_mutations.dataasset.yml:37
+msgctxt "SFP_ADA,MSG_SFP_FirstBuild_SlugMutations.Subtitle_002"
+msgid "While collecting specimens, look for white, lime, turquoise and red Power Slugs. They also occur in the wild."
+msgstr ""
+
+#. Key:	SlugDNA.White.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:13
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:13
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.White.Description"
+msgid "Genetic material collected from a wild White Slug mutation. Each mutation yields two DNA capsules. Can be cultured into White Slug Eggs or processed into Power Fragments."
+msgstr ""
+
+#. Key:	SlugDNA.Lime.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:29
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:29
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Lime.Name"
+msgid "Slug DNA - Lime"
+msgstr ""
+
+#. Key:	SlugDNA.Lime.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:33
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:33
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Lime.Description"
+msgid "Genetic material collected from a wild Lime Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Lime Slug Eggs or processed into Power Fragments."
+msgstr ""
+
+#. Key:	SlugDNA.Turquoise.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:49
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:49
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Turquoise.Name"
+msgid "Slug DNA - Turquoise"
+msgstr ""
+
+#. Key:	SlugDNA.Turquoise.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:53
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:53
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Turquoise.Description"
+msgid "Genetic material collected from a wild Turquoise Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Turquoise Slug Eggs or processed into Power Fragments."
+msgstr ""
+
+#. Key:	SlugDNA.Red.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:69
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:69
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Red.Name"
+msgid "Slug DNA - Red"
+msgstr ""
+
+#. Key:	SlugDNA.Red.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:73
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:73
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.Red.Description"
+msgid "Genetic material collected from a wild Red Slug mutation. Each mutation yields two DNA capsules. Can be cultured into Red Slug Eggs or processed into Power Fragments."
+msgstr ""
+
+#. Key:	SlugDNA.White.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna.item.yml:9
+#: DataForge/SFPSlugMutations/items/slug_dna.item.yml:9
+msgctxt "SatisfactoryPlus.SlugMutations,SlugDNA.White.Name"
+msgid "Slug DNA - White"
+msgstr ""
+
+#. Key:	SlugScanner.Red.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:102
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:102
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Red.Name"
+msgid "Red Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Red.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:106
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:106
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Red.Description"
+msgid "Object Scanner signature for Red Power Slug."
+msgstr ""
+
+#. Key:	SlugScanner.Red.ScanText
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:121
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:121
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Red.ScanText"
+msgid "Red Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.White.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:13
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:13
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.White.Description"
+msgid "Object Scanner signature for White Power Slug."
+msgstr ""
+
+#. Key:	SlugScanner.White.ScanText
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:28
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:28
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.White.ScanText"
+msgid "White Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Lime.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:40
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:40
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Lime.Name"
+msgid "Lime Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Lime.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:44
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:44
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Lime.Description"
+msgid "Object Scanner signature for Lime Power Slug."
+msgstr ""
+
+#. Key:	SlugScanner.Lime.ScanText
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:59
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:59
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Lime.ScanText"
+msgid "Lime Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Turquoise.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:71
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:71
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Turquoise.Name"
+msgid "Turquoise Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Turquoise.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:75
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:75
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Turquoise.Description"
+msgid "Object Scanner signature for Turquoise Power Slug."
+msgstr ""
+
+#. Key:	SlugScanner.White.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:9
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:9
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.White.Name"
+msgid "White Power Slug"
+msgstr ""
+
+#. Key:	SlugScanner.Turquoise.ScanText
+#. SourceLocation:	DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:90
+#: DataForge/SFPSlugMutations/items/slug_dna_scanner.item.yml:90
+msgctxt "SatisfactoryPlus.SlugMutations,SlugScanner.Turquoise.ScanText"
+msgid "Turquoise Power Slug"
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Red.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:123
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:123
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Red.Name"
+msgid "DNA Research (Red)"
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Red.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:127
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:127
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Red.Description"
+msgid "Analyze Red Power Slug DNA to craft eggs and unlock Object Scanner detection."
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.White.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:13
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:13
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.White.Description"
+msgid "Analyze White Power Slug DNA to craft eggs and unlock Object Scanner detection."
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Lime.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:47
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:47
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Lime.Name"
+msgid "DNA Research (Lime)"
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Lime.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:51
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:51
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Lime.Description"
+msgid "Analyze Lime Power Slug DNA to craft eggs and unlock Object Scanner detection."
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Turquoise.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:85
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:85
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Turquoise.Name"
+msgid "DNA Research (Turquoise)"
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.Turquoise.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:89
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:89
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.Turquoise.Description"
+msgid "Analyze Turquoise Power Slug DNA to craft eggs and unlock Object Scanner detection."
+msgstr ""
+
+#. Key:	Schematic.DNAResearch.White.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:9
+#: DataForge/SFPSlugMutations/progression/schematics/slug_dna_research.schematic.yml:9
+msgctxt "SatisfactoryPlus.SlugMutations,Schematic.DNAResearch.White.Name"
+msgid "DNA Research (White)"
+msgstr ""
+
+#. Key:	Recipe.AssemblerPowerFragmentTurquoise.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:117
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:117
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.AssemblerPowerFragmentTurquoise.Name"
+msgid "Power Fragment (Turquoise DNA)"
+msgstr ""
+
+#. Key:	Recipe.AssemblerPowerFragmentRed.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:135
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:135
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.AssemblerPowerFragmentRed.Name"
+msgid "Power Fragment (Red DNA)"
+msgstr ""
+
+#. Key:	Recipe.DNAToEggLime.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:27
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:27
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.DNAToEggLime.Name"
+msgid "Lime Slug Egg"
+msgstr ""
+
+#. Key:	Recipe.DNAToEggTurquoise.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:45
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:45
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.DNAToEggTurquoise.Name"
+msgid "Turquoise Slug Egg"
+msgstr ""
+
+#. Key:	Recipe.DNAToEggRed.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:63
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:63
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.DNAToEggRed.Name"
+msgid "Red Slug Egg"
+msgstr ""
+
+#. Key:	Recipe.AssemblerPowerFragmentWhite.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:81
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:81
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.AssemblerPowerFragmentWhite.Name"
+msgid "Power Fragment (White DNA)"
+msgstr ""
+
+#. Key:	Recipe.DNAToEggWhite.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:9
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:9
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.DNAToEggWhite.Name"
+msgid "White Slug Egg"
+msgstr ""
+
+#. Key:	Recipe.AssemblerPowerFragmentLime.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:99
+#: DataForge/SFPSlugMutations/recipes/slug_dna_consumption.recipe.yml:99
+msgctxt "SatisfactoryPlus.SlugMutations,Recipe.AssemblerPowerFragmentLime.Name"
+msgid "Power Fragment (Lime DNA)"
+msgstr ""
+
+#. Key:	SlugMutations.Description
+#. SourceLocation:	DataForge/SFPSlugMutations/slug_mutations.sfpmodule.yml:12
+#: DataForge/SFPSlugMutations/slug_mutations.sfpmodule.yml:12
+msgctxt "SatisfactoryPlus.Modules,SlugMutations.Description"
+msgid "Wild Power Slugs come in seven colours. With at least 35 slugs left, each colour gets at least five locations. The remaining draws use weights of 8 for Blue, Yellow and Purple, 2 for White and Lime, and 1 for Turquoise and Red. Each slug gives two DNA capsules. Disabling the module removes wild mutations and their DNA recipes."
+msgstr ""
+
+#. Key:	SlugMutations.Name
+#. SourceLocation:	DataForge/SFPSlugMutations/slug_mutations.sfpmodule.yml:8
+#: DataForge/SFPSlugMutations/slug_mutations.sfpmodule.yml:8
+msgctxt "SatisfactoryPlus.Modules,SlugMutations.Name"
+msgid "Slug Mutations"
+msgstr ""
+

@@ -1,7 +1,7 @@
 type: sfpmodule
 category: Power
 id: WaterDam
-icon: /RefinedPower/Buildables/WaterDam/Buildable/Icon_RP_WaterDam.Icon_RP_WaterDam
+icon: /SatisfactoryPlus/Content/UI/Icons/Building/IconDesc_RP_WaterDam_256.IconDesc_RP_WaterDam_256
 name:
   ns: SatisfactoryPlus.Modules
   key: WaterDam.Name

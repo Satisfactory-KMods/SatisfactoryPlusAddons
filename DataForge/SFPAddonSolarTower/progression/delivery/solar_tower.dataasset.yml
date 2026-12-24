@@ -21,7 +21,7 @@ assets:
         key: SolarTower.Description
         source: Unlock a Solar Tower and mirrors through a Tier 6 Delivery. Aim mirrors at the tower to turn water
           into hot steam during daylight. Plan for backup power at night.
-      mIcon: /RefinedPower/Buildables/SolarPowerTower/Tower/Icon_RP_SolarPowerTower.Icon_RP_SolarPowerTower
+      mIcon: /SatisfactoryPlus/Content/UI/Icons/Building/IconDesc_RP_SolarPowerTower_256.IconDesc_RP_SolarPowerTower_256
       mCosts:
         - ItemClass: /KLib/Assets/Parts/Production/Metal/Plates/Desc_Glass.Desc_Glass_C
           Amount: 120

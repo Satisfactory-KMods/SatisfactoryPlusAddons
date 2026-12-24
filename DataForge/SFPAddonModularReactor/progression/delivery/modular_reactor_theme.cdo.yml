@@ -10,5 +10,5 @@ patches:
       mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Nuklear.BP_DeliveryTheme_Nuklear_C
       mCoordinate:
         X: 0
-        Y: -5
+        Y: -3
       mParentTask: EKAPIDeliveryTaskParent::BelowLeft

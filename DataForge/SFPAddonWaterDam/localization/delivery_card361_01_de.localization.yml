@@ -1,0 +1,14 @@
+type: localization
+namespace: SatisfactoryPlus.Delivery
+culture: de
+entries:
+  WaterDam.Name:
+    source: Water Dam
+    text: Staudamm
+  WaterDam.Description:
+    source: Generates hydroelectric power at designated waterfall dam sites. The Resource Scanner can locate Water Dam Nodes
+      after this unlock. Construction costs apply to each dam section and scale with the site width. Water extraction is available
+      in Water and Power mode.
+    text: Erzeugt Strom aus Wasserkraft an vorgesehenen Staudammstandorten an Wasserfällen. Nach dem Freischalten kann der
+      Ressourcenscanner Staudamm-Standorte orten. Die Baukosten fallen pro Dammabschnitt an und richten sich nach der Breite
+      des Standorts. Im Modus „Wasser und Strom“ kannst du auch Wasser fördern.

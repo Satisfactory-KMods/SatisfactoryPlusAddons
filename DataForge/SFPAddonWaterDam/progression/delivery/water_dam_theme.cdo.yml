@@ -9,6 +9,6 @@ patches:
     properties:
       mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
       mCoordinate:
-        X: 5
-        Y: 2
+        X: 3
+        Y: 1
       mParentTask: EKAPIDeliveryTaskParent::BelowLeft

@@ -1,0 +1,34 @@
+type: cdo
+afterItems: true
+conditions:
+  config: "sfp:disabledModule.LootChests == false"
+patches:
+  - target: /KLib/Assets/Pickups/BP_LootChest_02.BP_LootChest_02_C
+    properties:
+      mRandomData:
+        $op: append_unique
+        value:
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+            mAmountRange:
+              mMin: 1
+              mMax: 1
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White
+            mAmountRange:
+              mMin: 2
+              mMax: 2
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+            mAmountRange:
+              mMin: 1
+              mMax: 1
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime
+            mAmountRange:
+              mMin: 2
+              mMax: 2
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise
+            mAmountRange:
+              mMin: 1
+              mMax: 2
+          - mItemClass: /KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red
+            mAmountRange:
+              mMin: 1
+              mMax: 2

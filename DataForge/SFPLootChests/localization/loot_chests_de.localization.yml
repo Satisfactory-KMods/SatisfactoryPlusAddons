@@ -1,0 +1,10 @@
+type: localization
+namespace: SatisfactoryPlus.Modules
+culture: de
+entries:
+  LootChests.Name:
+    source: Loot Chests
+    text: Loot-Kisten
+  LootChests.Description:
+    source: Find early materials and slug DNA in loot chests. Turn this off to hide loot chests and their scanner entry. Saved contents are kept.
+    text: In Loot-Kisten findest du Materialien für den Einstieg und Schnecken-DNA. Wenn du das Modul ausschaltest, werden die Loot-Kisten und ihr Scanner-Eintrag ausgeblendet. Gespeicherte Inhalte bleiben erhalten.

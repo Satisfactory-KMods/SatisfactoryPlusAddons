@@ -1,0 +1,12 @@
+type: localization
+namespace: SatisfactoryPlus.Modules
+culture: de
+entries:
+  ModularReactor.Name:
+    source: Modular Reactor
+    text: Modularer Reaktor
+  ModularReactor.Description:
+    source: Unlock a Modular Reactor through a Tier 8 Delivery. Build a ring with ten chambers, connect water and coolant,
+      and arrange uranium waste storage before loading fuel rods.
+    text: Schalte einen modularen Reaktor über eine Lieferung der Stufe 8 frei. Baue einen Ring aus zehn Kammern, schließe
+      Wasser und Kühlmittel an und richte ein Lager für Uranabfall ein, bevor du Brennstäbe einsetzt.

@@ -1,0 +1,16 @@
+type: cdo
+afterItems: true
+patches:
+  - target: /Game/FactoryGame/Character/Creature/Wildlife/SpaceRabbit/BP_SpaceRabbitSettings.BP_SpaceRabbitSettings_C
+    properties:
+      mLootTable:
+        $op: append_unique
+        value:
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White'",ItemState=()),NumItems=1)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_White'",ItemState=()),NumItems=2)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime'",ItemState=()),NumItems=1)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Lime'",ItemState=()),NumItems=2)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise'",ItemState=()),NumItems=1)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Turquoise'",ItemState=()),NumItems=2)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red'",ItemState=()),NumItems=1)
+          - (Item=(ItemClass="/Script/CoreUObject.Class'/KDataForge/Gen/SFPSlugMutations.Gen_SFPSlugMutations_Desc_EggDNA_Red'",ItemState=()),NumItems=2)

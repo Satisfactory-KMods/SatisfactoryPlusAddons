@@ -1,0 +1,12 @@
+type: localization
+namespace: SatisfactoryPlus.Modules
+culture: de
+entries:
+  Icarus.Name:
+    source: Icarus
+    text: Icarus
+  Icarus.Description:
+    source: Unlock the Icarus receiver, supply launcher and four repair kits through a Tier 9 Delivery. Keep all four reserves
+      supplied, even at night. The receiver converts water into hot steam during daylight.
+    text: Schalte den Icarus-Empfänger, die Versorgungsabschussvorrichtung und vier Reparatursätze über eine Lieferung der
+      Stufe 9 frei. Halte alle vier Vorräte gefüllt, auch nachts. Tagsüber wandelt der Empfänger Wasser in heißen Dampf um.

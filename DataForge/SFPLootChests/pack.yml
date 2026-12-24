@@ -1,0 +1,12 @@
+ref: SFPLootChests
+name: Loot Chests
+version: 1.0.0
+description: Find loot chests with early materials and slug DNA while exploring.
+contributer: Kyri123
+enabled: true
+dependencies:
+  - SatisfactoryPlusDataForge
+conditions:
+  hasMod:
+    - SatisfactoryPlus
+    - KLib

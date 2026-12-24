@@ -9,7 +9,7 @@ patches:
     properties:
       mCategory: /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryTheme_Titan.BP_DeliveryTheme_Titan_C
       mCoordinate:
-        X: 2
+        X: 1
         Y: -1
       mParentTask: EKAPIDeliveryTaskParent::BelowLeft
   - target: /KDataForge/GenAssets/SFPAddonCobaltWorkshop.Gen_SFPAddonCobaltWorkshop_Delivery_MagneticDrive
@@ -18,4 +18,4 @@ patches:
       mCoordinate:
         X: 1
         Y: -2
-      mParentTask: EKAPIDeliveryTaskParent::BelowRight
+      mParentTask: EKAPIDeliveryTaskParent::Bottom

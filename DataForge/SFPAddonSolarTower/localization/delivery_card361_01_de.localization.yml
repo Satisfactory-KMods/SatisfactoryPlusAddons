@@ -1,0 +1,12 @@
+type: localization
+namespace: SatisfactoryPlus.Modules
+culture: de
+entries:
+  SolarTower.Name:
+    source: Solar Tower
+    text: Solarturm
+  SolarTower.Description:
+    source: Unlock a Solar Tower and mirrors through a Tier 6 Delivery. Aim mirrors at the tower to turn water into hot steam
+      during daylight. Plan for backup power at night.
+    text: Schalte einen Solarturm und Spiegel über eine Lieferung der Stufe 6 frei. Richte die Spiegel auf den Turm, damit
+      er tagsüber Wasser in heißen Dampf umwandelt. Plane eine Reserve für die Stromversorgung in der Nacht ein.

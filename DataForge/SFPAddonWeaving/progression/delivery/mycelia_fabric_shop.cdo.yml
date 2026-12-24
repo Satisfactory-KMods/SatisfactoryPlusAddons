@@ -1,7 +1,7 @@
 # Card #360 (weaving_custom_v4): guard-free move of Delivery_MyceliaFabric into AlternateShop.
 # Supersedes historical weaving_dependency_v3/patches/02b_stage2_weaving_shop_move.patch.
 # Do NOT deploy into live DataForge until the coordinated #360 Shop activation enables the 80 saved
-# DT_AltShop_* tasks and builds/ships KAPI + KPCL (with KPCLDeliveryTaskCompletedDependency).
+# DT_AltShop_* tasks and builds/ships KAPI + KPCL.
 # KDF hasClass cannot detect task-level bIsDisabled; leaving bIsDisabled untouched (enabled) ensures
 # a disabled shop never swallows the offer.
 # Sort order in CDOChanges (same pack SFPAddonWeaving):
@@ -11,7 +11,7 @@
 type: cdo
 conditions:
   hasClass:
-    - /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+    - /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
     - /SatisfactoryPlus/Content/Delivery/Support/Categories/BP_DeliveryAlternateShop.BP_DeliveryAlternateShop_C
 patches:
   - matchName: /KDataForge/GenAssets/SFPAddonWeaving.Gen_SFPAddonWeaving_Delivery_MyceliaFabric
@@ -25,6 +25,10 @@ patches:
         X: 11
         Y: 6
       mParentTask: 0
+      mName:
+        ns: SatisfactoryPlus.Delivery
+        key: Weaving.MyceliaFabric.Name
+        source: 'Alternate: Mycelia Fabric'
       mCosts:
         - ItemClass: /Game/FactoryGame/Resource/Parts/ResourceSinkCoupon/Desc_ResourceSinkCoupon.Desc_ResourceSinkCoupon_C
           Amount: 2
@@ -37,8 +41,8 @@ patches:
       mTaskDependencies:
         $op: append
         value:
-          - class: /Script/KPrivateCodeLib.KPCLDeliveryTaskCompletedDependency
+          - class: /Game/FactoryGame/AvailabilityDependencies/BP_SchematicPurchasedDependency.BP_SchematicPurchasedDependency_C
             properties:
-              bRequireAllTasksCompleted: true
-              mTasks:
-                - /SatisfactoryPlus/Content/Delivery/T05_OilRefinery/DT_T05_050.DT_T05_050
+              mRequireAllSchematicsToBePurchased: true
+              mSchematics:
+                - /SatisfactoryPlus/Content/SchematicManager/MAM/Schematics/Farming/Schematic_Tree_Farming_WetDirtFarming.Schematic_Tree_Farming_WetDirtFarming_C
